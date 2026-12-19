@@ -1,0 +1,66 @@
+[
+ {
+  "id": "L1",
+  "text": "A man collapses on a busy street. Twenty people see it."
+ },
+ {
+  "id": "L2",
+  "text": "And every single one of them thinks the exact same thing..."
+ },
+ {
+  "id": "L3",
+  "text": "Someone else will call.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "L3b",
+  "text": "Someone else will call.",
+  "voice": "am_adam",
+  "speed": 1.0
+ },
+ {
+  "id": "L3c",
+  "text": "Someone else will call.",
+  "voice": "bf_emma",
+  "speed": 1.05
+ },
+ {
+  "id": "L4",
+  "text": "Psychologists call it the bystander effect. In classic experiments, people who were alone helped far more often than people in a group."
+ },
+ {
+  "id": "L5",
+  "text": "The more eyes there are, the less each one feels it's their job."
+ },
+ {
+  "id": "L6",
+  "text": "Zunu feels it too. His hand reaches for his phone... then stops. Surely someone already called."
+ },
+ {
+  "id": "L7",
+  "text": "But here's the hopeful part. When researchers studied real street cameras, someone stepped in about nine times out of ten."
+ },
+ {
+  "id": "L8",
+  "text": "So the trick is breaking the freeze. Don't shout, somebody call!"
+ },
+ {
+  "id": "L9a",
+  "text": "Point at one person."
+ },
+ {
+  "id": "L9b",
+  "text": "You... in the red hat. Call an ambulance, now.",
+  "voice": "am_puck",
+  "speed": 1.0
+ },
+ {
+  "id": "L10",
+  "text": "Red Hat dials. Two more run over. Someone kneels down."
+ },
+ {
+  "id": "L11",
+  "text": "One pointed finger turned twenty strangers into a team. Next time, be the one who points."
+ }
+]
