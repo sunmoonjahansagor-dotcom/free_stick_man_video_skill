@@ -1,0 +1,1586 @@
+{
+ "title": "ZunuTales Brain Bugs \u2014 Negativity Bias (deep dive)",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 488.84
+ },
+ "lines": [
+  {
+   "id": "O1",
+   "ch": "open",
+   "text": "Ninety-nine people tell you your work is great. One person says it's cringe.",
+   "chunks": [
+    "Ninety-nine people tell you",
+    "your work is great.",
+    "One person says it's cringe."
+   ],
+   "start": 0.4,
+   "vo_end": 5.25,
+   "end": 5.7,
+   "chunk_t": [
+    0.4,
+    1.89,
+    3.38
+   ]
+  },
+  {
+   "id": "O2",
+   "ch": "open",
+   "text": "Three days later, which one are you still thinking about?",
+   "chunks": [
+    "Three days later,",
+    "which one are you still thinking about?"
+   ],
+   "start": 5.75,
+   "vo_end": 8.71,
+   "end": 9.16,
+   "chunk_t": [
+    5.75,
+    6.64
+   ]
+  },
+  {
+   "id": "O3",
+   "ch": "open",
+   "text": "If you picked the one, you're not weak, and you're not broken.",
+   "chunks": [
+    "If you picked the one,",
+    "you're not weak,",
+    "and you're not broken."
+   ],
+   "start": 9.21,
+   "vo_end": 12.4,
+   "end": 12.85,
+   "chunk_t": [
+    9.21,
+    10.54,
+    11.34
+   ]
+  },
+  {
+   "id": "O4",
+   "ch": "open",
+   "text": "You're running one of the oldest programs in the human brain. Psychologists call it the negativity bias.",
+   "chunks": [
+    "You're running one of the",
+    "oldest programs in the human brain.",
+    "Psychologists call it the negativity bias."
+   ],
+   "start": 12.9,
+   "vo_end": 19.72,
+   "end": 20.17,
+   "chunk_t": [
+    12.9,
+    14.91,
+    17.31
+   ]
+  },
+  {
+   "id": "O5",
+   "ch": "open",
+   "text": "In this video, we'll look at what it is, why your brain does it, how the internet is built around it, and a plot twist about a famous happiness number that turned out to be wrong.",
+   "chunks": [
+    "In this video,",
+    "we'll look at what it is,",
+    "why your brain does it,",
+    "how the internet is built around it,",
+    "and a plot twist about",
+    "a famous happiness number that",
+    "turned out to be wrong."
+   ],
+   "start": 20.22,
+   "vo_end": 30.94,
+   "end": 31.39,
+   "chunk_t": [
+    20.22,
+    21.11,
+    22.9,
+    24.39,
+    26.47,
+    27.96,
+    29.45
+   ]
+  },
+  {
+   "id": "O6",
+   "ch": "open",
+   "text": "This is Zunu's Brain Bugs. Let's weigh the rock.",
+   "chunks": [
+    "This is Zunu's Brain Bugs.",
+    "Let's weigh the rock."
+   ],
+   "start": 31.44,
+   "vo_end": 34.51,
+   "end": 34.96,
+   "chunk_t": [
+    31.44,
+    33.15
+   ]
+  },
+  {
+   "id": "A1",
+   "ch": "bad",
+   "text": "In two thousand and one, a team of psychologists led by Roy Baumeister reviewed decades of research, from relationships, to feedback, to everyday moods.",
+   "chunks": [
+    "In two thousand and one,",
+    "a team of psychologists led",
+    "by Roy Baumeister reviewed decades of research,",
+    "from relationships,",
+    "to feedback,",
+    "to everyday moods."
+   ],
+   "start": 37.61,
+   "vo_end": 48.64,
+   "end": 49.09,
+   "chunk_t": [
+    37.61,
+    39.91,
+    42.21,
+    45.42,
+    46.34,
+    47.26
+   ]
+  },
+  {
+   "id": "A2",
+   "ch": "bad",
+   "text": "They gave their paper a blunt title. Bad is stronger than good.",
+   "chunks": [
+    "They gave their paper a blunt title.",
+    "Bad is stronger than good."
+   ],
+   "start": 49.14,
+   "vo_end": 52.75,
+   "end": 53.2,
+   "chunk_t": [
+    49.14,
+    51.25
+   ]
+  },
+  {
+   "id": "A3",
+   "ch": "bad",
+   "text": "Across area after area, bad things had bigger and longer-lasting effects than good things of the same size.",
+   "chunks": [
+    "Across area after area,",
+    "bad things had bigger and",
+    "longer-lasting effects than good things",
+    "of the same size."
+   ],
+   "start": 53.25,
+   "vo_end": 60.44,
+   "end": 60.89,
+   "chunk_t": [
+    53.25,
+    54.85,
+    56.84,
+    58.84
+   ]
+  },
+  {
+   "id": "A3b",
+   "ch": "bad",
+   "text": "Bad first impressions also form faster than good ones, and they're harder to undo. One rude moment can outlast ten polite ones.",
+   "chunks": [
+    "Bad first impressions also form",
+    "faster than good ones,",
+    "and they're harder to undo.",
+    "One rude moment can",
+    "outlast ten polite ones."
+   ],
+   "start": 60.94,
+   "vo_end": 69.69,
+   "end": 70.14,
+   "chunk_t": [
+    60.94,
+    62.93,
+    64.52,
+    66.51,
+    68.1
+   ]
+  },
+  {
+   "id": "A4",
+   "ch": "bad",
+   "text": "A harsh word from a friend can outweigh a week of kind ones. One bad day at work can colour a whole month.",
+   "chunks": [
+    "A harsh word from a",
+    "friend can outweigh a",
+    "week of kind ones.",
+    "One bad day at work",
+    "can colour a whole month."
+   ],
+   "start": 70.19,
+   "vo_end": 77.22,
+   "end": 77.67,
+   "chunk_t": [
+    70.19,
+    71.72,
+    72.94,
+    74.16,
+    75.69
+   ]
+  },
+  {
+   "id": "A5",
+   "ch": "bad",
+   "text": "That same year, psychologists Paul Rozin and Edward Royzman gave the pattern its name. Negativity bias.",
+   "chunks": [
+    "That same year,",
+    "psychologists Paul Rozin and Edward",
+    "Royzman gave the pattern its name.",
+    "Negativity bias."
+   ],
+   "start": 77.72,
+   "vo_end": 85.2,
+   "end": 85.65,
+   "chunk_t": [
+    77.72,
+    79.12,
+    81.46,
+    84.27
+   ]
+  },
+  {
+   "id": "A6",
+   "ch": "bad",
+   "text": "As Rozin put it, a single cockroach ruins a bowl of cherries. But a single cherry does nothing for a bowl of cockroaches.",
+   "chunks": [
+    "As Rozin put it,",
+    "a single cockroach ruins",
+    "a bowl of cherries.",
+    "But a single cherry does",
+    "nothing for a bowl of cockroaches."
+   ],
+   "start": 85.7,
+   "vo_end": 94.03,
+   "end": 94.48,
+   "chunk_t": [
+    85.7,
+    87.15,
+    88.6,
+    90.05,
+    91.86
+   ]
+  },
+  {
+   "id": "A7",
+   "ch": "bad",
+   "text": "Bad stuff doesn't just weigh more. It spreads.",
+   "chunks": [
+    "Bad stuff doesn't just weigh more.",
+    "It spreads."
+   ],
+   "start": 94.53,
+   "vo_end": 97.23,
+   "end": 97.68,
+   "chunk_t": [
+    94.53,
+    96.56
+   ]
+  },
+  {
+   "id": "A7b",
+   "ch": "bad",
+   "text": "Quick test. Think about yesterday. What's the first moment that pops into your head? If it's the annoying one, welcome. That's the bias, live.",
+   "chunks": [
+    "Quick test.",
+    "Think about yesterday.",
+    "What's the first moment that",
+    "pops into your head?",
+    "If it's the annoying one,",
+    "welcome.",
+    "That's the bias,",
+    "live."
+   ],
+   "start": 97.73,
+   "vo_end": 106.6,
+   "end": 107.05,
+   "chunk_t": [
+    97.73,
+    98.47,
+    99.58,
+    101.43,
+    102.9,
+    104.75,
+    105.12,
+    106.23
+   ]
+  },
+  {
+   "id": "A8",
+   "ch": "bad",
+   "text": "You can even see it with money. In classic work by Daniel Kahneman and Amos Tversky, losing a sum of money felt roughly twice as strong as winning the same amount.",
+   "chunks": [
+    "You can even see it with money.",
+    "In classic work by Daniel",
+    "Kahneman and Amos Tversky,",
+    "losing a sum of money",
+    "felt roughly twice as strong",
+    "as winning the same amount."
+   ],
+   "start": 107.1,
+   "vo_end": 118.01,
+   "end": 118.46,
+   "chunk_t": [
+    107.1,
+    109.56,
+    111.32,
+    112.73,
+    114.49,
+    116.25
+   ]
+  },
+  {
+   "id": "A9",
+   "ch": "bad",
+   "text": "Researchers still debate exactly how big that gap is. But the direction keeps showing up.",
+   "chunks": [
+    "Researchers still debate exactly how",
+    "big that gap is.",
+    "But the direction keeps showing up."
+   ],
+   "start": 118.51,
+   "vo_end": 124.06,
+   "end": 124.51,
+   "chunk_t": [
+    118.51,
+    120.36,
+    121.84
+   ]
+  },
+  {
+   "id": "B1",
+   "ch": "brain",
+   "text": "So what's happening inside your head?",
+   "chunks": [
+    "So what's happening inside your head?"
+   ],
+   "start": 127.16,
+   "vo_end": 129.15,
+   "end": 129.6,
+   "chunk_t": [
+    127.16
+   ]
+  },
+  {
+   "id": "B2",
+   "ch": "brain",
+   "text": "In one experiment from nineteen ninety-eight, researchers recorded people's brain activity while they looked at pictures. Some pleasant, some unpleasant, some neutral.",
+   "chunks": [
+    "In one experiment from nineteen ninety-eight,",
+    "researchers recorded people's brain activity",
+    "while they looked at pictures.",
+    "Some pleasant,",
+    "some unpleasant,",
+    "some neutral."
+   ],
+   "start": 129.65,
+   "vo_end": 139.97,
+   "end": 140.42,
+   "chunk_t": [
+    129.65,
+    132.46,
+    134.81,
+    137.16,
+    138.09,
+    139.03
+   ]
+  },
+  {
+   "id": "B3",
+   "ch": "brain",
+   "text": "Within a fraction of a second, the brain responded more strongly to the unpleasant pictures. The bad stuff was simply louder.",
+   "chunks": [
+    "Within a fraction of a second,",
+    "the brain responded more strongly",
+    "to the unpleasant pictures.",
+    "The bad stuff was simply louder."
+   ],
+   "start": 140.47,
+   "vo_end": 148.51,
+   "end": 148.96,
+   "chunk_t": [
+    140.47,
+    142.77,
+    144.68,
+    146.21
+   ]
+  },
+  {
+   "id": "B4",
+   "ch": "brain",
+   "text": "And it's not just a lab thing. In twenty nineteen, a study across seventeen countries, on six continents, measured people's skin and heart responses while they watched real news clips.",
+   "chunks": [
+    "And it's not just a lab thing.",
+    "In twenty nineteen,",
+    "a study across seventeen countries,",
+    "on six continents,",
+    "measured people's skin and heart",
+    "responses while they watched real news clips."
+   ],
+   "start": 149.01,
+   "vo_end": 161.11,
+   "end": 161.56,
+   "chunk_t": [
+    149.01,
+    151.83,
+    153.04,
+    155.06,
+    156.27,
+    158.29
+   ]
+  },
+  {
+   "id": "B5",
+   "ch": "brain",
+   "text": "On average, negative stories set bodies off more than positive ones.",
+   "chunks": [
+    "On average,",
+    "negative stories set bodies off",
+    "more than positive ones."
+   ],
+   "start": 161.61,
+   "vo_end": 166.37,
+   "end": 166.82,
+   "chunk_t": [
+    161.61,
+    162.48,
+    164.64
+   ]
+  },
+  {
+   "id": "B5b",
+   "ch": "brain",
+   "text": "But, and this matters, not everyone reacted the same way. Hold on to that. It comes back in the plot twist.",
+   "chunks": [
+    "But,",
+    "and this matters,",
+    "not everyone reacted the same way.",
+    "Hold on to that.",
+    "It comes back in the plot twist."
+   ],
+   "start": 166.87,
+   "vo_end": 173.73,
+   "end": 174.18,
+   "chunk_t": [
+    166.87,
+    167.2,
+    168.18,
+    170.14,
+    171.44
+   ]
+  },
+  {
+   "id": "B6",
+   "ch": "brain",
+   "text": "Why would a brain be built like this? The leading explanation is survival.",
+   "chunks": [
+    "Why would a brain",
+    "be built like this?",
+    "The leading explanation is survival."
+   ],
+   "start": 174.23,
+   "vo_end": 178.64,
+   "end": 179.09,
+   "chunk_t": [
+    174.23,
+    175.59,
+    176.94
+   ]
+  },
+  {
+   "id": "B7",
+   "ch": "brain",
+   "text": "For our ancestors, missing a berry meant a hungry afternoon. Missing a snake meant there was no afternoon.",
+   "chunks": [
+    "For our ancestors,",
+    "missing a berry meant a hungry afternoon.",
+    "Missing a snake meant",
+    "there was no afternoon."
+   ],
+   "start": 179.14,
+   "vo_end": 186.0,
+   "end": 186.45,
+   "chunk_t": [
+    179.14,
+    180.28,
+    182.95,
+    184.48
+   ]
+  },
+  {
+   "id": "B8",
+   "ch": "brain",
+   "text": "A brain that over-reacted to danger was annoying. A brain that under-reacted to danger didn't get to be anyone's great-great-grandparent.",
+   "chunks": [
+    "A brain that over-reacted",
+    "to danger was annoying.",
+    "A brain that under-reacted to",
+    "danger didn't get to be anyone's great-great-grandparent."
+   ],
+   "start": 186.5,
+   "vo_end": 195.81,
+   "end": 196.26,
+   "chunk_t": [
+    186.5,
+    188.36,
+    190.22,
+    192.55
+   ]
+  },
+  {
+   "id": "B9",
+   "ch": "brain",
+   "text": "We are the descendants of the worriers.",
+   "chunks": [
+    "We are the descendants of the worriers."
+   ],
+   "start": 196.31,
+   "vo_end": 198.31,
+   "end": 198.76,
+   "chunk_t": [
+    196.31
+   ]
+  },
+  {
+   "id": "B9b",
+   "ch": "brain",
+   "text": "Our ancestors didn't need to be happy. They needed to be alive. And the brain they passed down still runs that old rule. Better safe than sorry.",
+   "chunks": [
+    "Our ancestors didn't need to be happy.",
+    "They needed to be alive.",
+    "And the brain they passed",
+    "down still runs that old rule.",
+    "Better safe than sorry."
+   ],
+   "start": 198.81,
+   "vo_end": 208.21,
+   "end": 208.66,
+   "chunk_t": [
+    198.81,
+    201.25,
+    202.99,
+    204.73,
+    206.82
+   ]
+  },
+  {
+   "id": "C1",
+   "ch": "world",
+   "text": "Now take that ancient program, and plug it into a phone.",
+   "chunks": [
+    "Now take that ancient program,",
+    "and plug it into a phone."
+   ],
+   "start": 211.31,
+   "vo_end": 214.74,
+   "end": 215.19,
+   "chunk_t": [
+    211.31,
+    212.87
+   ]
+  },
+  {
+   "id": "C2",
+   "ch": "world",
+   "text": "In twenty twenty-three, researchers analysed over a hundred thousand headline tests from the news site Upworthy, where readers were randomly shown different headlines for the same story.",
+   "chunks": [
+    "In twenty twenty-three,",
+    "researchers analysed over a hundred",
+    "thousand headline tests from",
+    "the news site Upworthy,",
+    "where readers were randomly shown",
+    "different headlines for the same story."
+   ],
+   "start": 215.24,
+   "vo_end": 226.57,
+   "end": 227.02,
+   "chunk_t": [
+    215.24,
+    216.5,
+    218.6,
+    220.28,
+    221.95,
+    224.05
+   ]
+  },
+  {
+   "id": "C3",
+   "ch": "world",
+   "text": "Negative words won. In an average headline, each extra negative word raised the click rate by about two percent. Each positive word lowered it.",
+   "chunks": [
+    "Negative words won.",
+    "In an average headline,",
+    "each extra negative word raised",
+    "the click rate by about two percent.",
+    "Each positive word lowered it."
+   ],
+   "start": 227.07,
+   "vo_end": 236.58,
+   "end": 237.03,
+   "chunk_t": [
+    227.07,
+    228.26,
+    229.84,
+    231.83,
+    234.6
+   ]
+  },
+  {
+   "id": "C3b",
+   "ch": "world",
+   "text": "And not all bad words worked the same. Words linked to sadness pulled people in, while fear words actually pushed clicks down.",
+   "chunks": [
+    "And not all bad",
+    "words worked the same.",
+    "Words linked to sadness pulled people in,",
+    "while fear words actually pushed clicks down."
+   ],
+   "start": 237.08,
+   "vo_end": 245.1,
+   "end": 245.55,
+   "chunk_t": [
+    237.08,
+    238.54,
+    240.0,
+    242.55
+   ]
+  },
+  {
+   "id": "C4",
+   "ch": "world",
+   "text": "Multiply that across billions of clicks, and you get a feed that leans dark. Not because anyone planned it. Because we click on it.",
+   "chunks": [
+    "Multiply that across billions of clicks,",
+    "and you get a",
+    "feed that leans dark.",
+    "Not because anyone planned it.",
+    "Because we click on it."
+   ],
+   "start": 245.6,
+   "vo_end": 253.86,
+   "end": 254.31,
+   "chunk_t": [
+    245.6,
+    247.66,
+    249.04,
+    250.42,
+    252.14
+   ]
+  },
+  {
+   "id": "C4b",
+   "ch": "world",
+   "text": "It's not just the news. One one-star review jumps out among fifty five-star ones. One angry reply feels louder than a hundred quiet likes.",
+   "chunks": [
+    "It's not just the news.",
+    "One one-star review jumps out",
+    "among fifty five-star ones.",
+    "One angry reply feels louder",
+    "than a hundred quiet likes."
+   ],
+   "start": 254.36,
+   "vo_end": 264.53,
+   "end": 264.98,
+   "chunk_t": [
+    254.36,
+    256.48,
+    258.6,
+    260.29,
+    262.41
+   ]
+  },
+  {
+   "id": "C5",
+   "ch": "world",
+   "text": "Your brain finds the rock. And the internet has learned to hand you more rocks.",
+   "chunks": [
+    "Your brain finds the rock.",
+    "And the internet has learned",
+    "to hand you more rocks."
+   ],
+   "start": 265.03,
+   "vo_end": 269.71,
+   "end": 270.16,
+   "chunk_t": [
+    265.03,
+    266.59,
+    268.15
+   ]
+  },
+  {
+   "id": "C5b",
+   "ch": "world",
+   "text": "So tell me in the comments. What's one comment you still remember, good or bad? Let's see which kind wins.",
+   "chunks": [
+    "So tell me in the comments.",
+    "What's one comment you still remember,",
+    "good or bad?",
+    "Let's see which kind wins."
+   ],
+   "start": 270.21,
+   "vo_end": 277.16,
+   "end": 277.61,
+   "chunk_t": [
+    270.21,
+    272.3,
+    274.38,
+    275.42
+   ]
+  },
+  {
+   "id": "D1",
+   "ch": "twist",
+   "text": "Now, the plot twist.",
+   "chunks": [
+    "Now,",
+    "the plot twist."
+   ],
+   "start": 280.26,
+   "vo_end": 281.61,
+   "end": 282.06,
+   "chunk_t": [
+    280.26,
+    280.6
+   ]
+  },
+  {
+   "id": "D2",
+   "ch": "twist",
+   "text": "Maybe you've heard there's a magic ratio. That you need about three good moments for every bad one, to flourish. Some versions say five.",
+   "chunks": [
+    "Maybe you've heard there's a magic ratio.",
+    "That you need about three",
+    "good moments for every bad one,",
+    "to flourish.",
+    "Some versions say five."
+   ],
+   "start": 282.11,
+   "vo_end": 290.64,
+   "end": 291.09,
+   "chunk_t": [
+    282.11,
+    284.6,
+    286.38,
+    288.51,
+    289.22
+   ]
+  },
+  {
+   "id": "D3",
+   "ch": "twist",
+   "text": "The three-to-one idea came from a famous paper in two thousand and five, with a very precise-sounding number. Two point nine zero one three.",
+   "chunks": [
+    "The three-to-one idea came from",
+    "a famous paper in",
+    "two thousand and five,",
+    "with a very precise-sounding number.",
+    "Two point nine zero one three."
+   ],
+   "start": 291.14,
+   "vo_end": 300.6,
+   "end": 301.05,
+   "chunk_t": [
+    291.14,
+    293.11,
+    294.69,
+    296.26,
+    298.24
+   ]
+  },
+  {
+   "id": "D4",
+   "ch": "twist",
+   "text": "Then a graduate student named Nick Brown teamed up with physicist Alan Sokal and psychologist Harris Friedman, and checked the maths.",
+   "chunks": [
+    "Then a graduate student named",
+    "Nick Brown teamed up with",
+    "physicist Alan Sokal and psychologist Harris Friedman,",
+    "and checked the maths."
+   ],
+   "start": 301.1,
+   "vo_end": 309.52,
+   "end": 309.97,
+   "chunk_t": [
+    301.1,
+    303.1,
+    305.11,
+    307.92
+   ]
+  },
+  {
+   "id": "D5",
+   "ch": "twist",
+   "text": "Their verdict? The number was unfounded. The equations behind it didn't fit human emotions. And in twenty thirteen, the journal formally withdrew the mathematical model.",
+   "chunks": [
+    "Their verdict?",
+    "The number was unfounded.",
+    "The equations behind it",
+    "didn't fit human emotions.",
+    "And in twenty thirteen,",
+    "the journal formally withdrew the mathematical model."
+   ],
+   "start": 310.02,
+   "vo_end": 321.11,
+   "end": 321.56,
+   "chunk_t": [
+    310.02,
+    310.91,
+    312.68,
+    314.46,
+    316.23,
+    318.0
+   ]
+  },
+  {
+   "id": "D5b",
+   "ch": "twist",
+   "text": "It's a good reminder. A precise-looking number isn't the same as a true one.",
+   "chunks": [
+    "It's a good reminder.",
+    "A precise-looking number isn't the",
+    "same as a true one."
+   ],
+   "start": 321.61,
+   "vo_end": 326.18,
+   "end": 326.63,
+   "chunk_t": [
+    321.61,
+    322.92,
+    324.55
+   ]
+  },
+  {
+   "id": "D6",
+   "ch": "twist",
+   "text": "The five-to-one figure comes from research on couples. It's a rough guide, not a law of nature.",
+   "chunks": [
+    "The five-to-one figure comes",
+    "from research on couples.",
+    "It's a rough guide,",
+    "not a law of nature."
+   ],
+   "start": 326.68,
+   "vo_end": 332.84,
+   "end": 333.29,
+   "chunk_t": [
+    326.68,
+    328.13,
+    329.58,
+    331.03
+   ]
+  },
+  {
+   "id": "D7",
+   "ch": "twist",
+   "text": "So there's no magic number. But here's the hopeful part.",
+   "chunks": [
+    "So there's no magic number.",
+    "But here's the hopeful part."
+   ],
+   "start": 333.34,
+   "vo_end": 336.66,
+   "end": 337.11,
+   "chunk_t": [
+    333.34,
+    335.0
+   ]
+  },
+  {
+   "id": "D8",
+   "ch": "twist",
+   "text": "In that seventeen-country news study, plenty of people showed no negativity bias at all, and some even leaned positive.",
+   "chunks": [
+    "In that seventeen-country news study,",
+    "plenty of people showed no",
+    "negativity bias at all,",
+    "and some even leaned positive."
+   ],
+   "start": 337.16,
+   "vo_end": 345.27,
+   "end": 345.72,
+   "chunk_t": [
+    337.16,
+    339.29,
+    341.43,
+    343.14
+   ]
+  },
+  {
+   "id": "D9",
+   "ch": "twist",
+   "text": "And as people get older, research by Laura Carstensen and others finds they tend to pay more attention to the good, and remember more of it. Psychologists call it the positivity effect.",
+   "chunks": [
+    "And as people get older,",
+    "research by Laura Carstensen and",
+    "others finds they tend to",
+    "pay more attention to the good,",
+    "and remember more of it.",
+    "Psychologists call it the positivity effect."
+   ],
+   "start": 345.77,
+   "vo_end": 358.11,
+   "end": 358.56,
+   "chunk_t": [
+    345.77,
+    347.7,
+    349.63,
+    351.55,
+    353.87,
+    355.8
+   ]
+  },
+  {
+   "id": "D10",
+   "ch": "twist",
+   "text": "The bias is real. But it isn't fixed. Brains can learn to carry the feathers too.",
+   "chunks": [
+    "The bias is real.",
+    "But it isn't fixed.",
+    "Brains can learn to",
+    "carry the feathers too."
+   ],
+   "start": 358.61,
+   "vo_end": 363.9,
+   "end": 364.35,
+   "chunk_t": [
+    358.61,
+    359.93,
+    361.25,
+    362.58
+   ]
+  },
+  {
+   "id": "E1",
+   "ch": "fix",
+   "text": "So how do you stop one rock from ruining your week?",
+   "chunks": [
+    "So how do you stop",
+    "one rock from ruining your week?"
+   ],
+   "start": 367.0,
+   "vo_end": 369.83,
+   "end": 370.28,
+   "chunk_t": [
+    367.0,
+    368.29
+   ]
+  },
+  {
+   "id": "E2",
+   "ch": "fix",
+   "text": "One. Weigh the rock. Ask yourself, is this one person right, or just loud? One comment out of a hundred is data from one person.",
+   "chunks": [
+    "One.",
+    "Weigh the rock.",
+    "Ask yourself,",
+    "is this one person right,",
+    "or just loud?",
+    "One comment out of a",
+    "hundred is data from one person."
+   ],
+   "start": 370.33,
+   "vo_end": 379.02,
+   "end": 379.47,
+   "chunk_t": [
+    370.33,
+    370.68,
+    371.72,
+    372.42,
+    374.15,
+    375.2,
+    376.93
+   ]
+  },
+  {
+   "id": "E2b",
+   "ch": "fix",
+   "text": "Then go and find the other ninety-nine. Actually scroll back and read a few. Your brain needs evidence, not just a pep talk.",
+   "chunks": [
+    "Then go and find the other ninety-nine.",
+    "Actually scroll back and read a few.",
+    "Your brain needs evidence,",
+    "not just a pep talk."
+   ],
+   "start": 379.52,
+   "vo_end": 387.49,
+   "end": 387.94,
+   "chunk_t": [
+    379.52,
+    381.95,
+    384.37,
+    385.76
+   ]
+  },
+  {
+   "id": "E3",
+   "ch": "fix",
+   "text": "Two. Take the lesson, leave the sting. If the criticism has something real in it, keep that part, and put the rest down.",
+   "chunks": [
+    "Two.",
+    "Take the lesson,",
+    "leave the sting.",
+    "If the criticism has",
+    "something real in it,",
+    "keep that part,",
+    "and put the rest down."
+   ],
+   "start": 387.99,
+   "vo_end": 395.59,
+   "end": 396.04,
+   "chunk_t": [
+    387.99,
+    388.32,
+    389.31,
+    390.3,
+    391.62,
+    392.95,
+    393.94
+   ]
+  },
+  {
+   "id": "E4",
+   "ch": "fix",
+   "text": "Three. Savour the good on purpose. Your brain grabs bad moments automatically. Good ones need a few extra seconds of attention to stick.",
+   "chunks": [
+    "Three.",
+    "Savour the good on purpose.",
+    "Your brain grabs bad moments automatically.",
+    "Good ones need a few",
+    "extra seconds of attention to stick."
+   ],
+   "start": 396.09,
+   "vo_end": 405.1,
+   "end": 405.55,
+   "chunk_t": [
+    396.09,
+    396.48,
+    398.44,
+    400.79,
+    402.75
+   ]
+  },
+  {
+   "id": "E4b",
+   "ch": "fix",
+   "text": "Psychologists call this savouring. Telling a friend about a good moment, or replaying it for a few seconds, gives it more room to stay.",
+   "chunks": [
+    "Psychologists call this savouring.",
+    "Telling a friend about a good moment,",
+    "or replaying it for a few seconds,",
+    "gives it more room to stay."
+   ],
+   "start": 405.6,
+   "vo_end": 414.32,
+   "end": 414.77,
+   "chunk_t": [
+    405.6,
+    407.05,
+    409.6,
+    412.14
+   ]
+  },
+  {
+   "id": "E5",
+   "ch": "fix",
+   "text": "Four. Try the three good things exercise. Each night, write down three things that went well, and why. In one well-known study, it lifted people's mood for months. Later studies found smaller effects, so treat it as an experiment, not a cure.",
+   "chunks": [
+    "Four.",
+    "Try the three good things exercise.",
+    "Each night,",
+    "write down three things that went well,",
+    "and why.",
+    "In one well-known study,",
+    "it lifted people's mood for months.",
+    "Later studies found smaller effects,",
+    "so treat it as an experiment,",
+    "not a cure."
+   ],
+   "start": 414.82,
+   "vo_end": 431.1,
+   "end": 431.55,
+   "chunk_t": [
+    414.82,
+    415.21,
+    417.53,
+    418.31,
+    421.02,
+    421.8,
+    423.35,
+    425.67,
+    427.61,
+    429.94
+   ]
+  },
+  {
+   "id": "E6",
+   "ch": "fix",
+   "text": "Five. Curate your feed. If an app keeps handing you rocks, you're allowed to mute, unfollow, and close it.",
+   "chunks": [
+    "Five.",
+    "Curate your feed.",
+    "If an app keeps handing you rocks,",
+    "you're allowed to mute,",
+    "unfollow,",
+    "and close it."
+   ],
+   "start": 431.6,
+   "vo_end": 438.25,
+   "end": 438.7,
+   "chunk_t": [
+    431.6,
+    431.95,
+    433.0,
+    435.45,
+    436.85,
+    437.2
+   ]
+  },
+  {
+   "id": "E7",
+   "ch": "fix",
+   "text": "And six. When you give feedback, remember how heavy your words land. Be specific, be kind, and if you have to hand someone a rock, hand them a few feathers with it.",
+   "chunks": [
+    "And six.",
+    "When you give feedback,",
+    "remember how heavy your words land.",
+    "Be specific,",
+    "be kind,",
+    "and if you have to",
+    "hand someone a rock,",
+    "hand them a few feathers with it."
+   ],
+   "start": 438.75,
+   "vo_end": 449.05,
+   "end": 449.5,
+   "chunk_t": [
+    438.75,
+    439.39,
+    440.68,
+    442.61,
+    443.26,
+    443.9,
+    445.51,
+    446.8
+   ]
+  },
+  {
+   "id": "F1",
+   "ch": "end",
+   "text": "Your brain will always notice the rock first. That's not a flaw. It kept your ancestors alive.",
+   "chunks": [
+    "Your brain will always",
+    "notice the rock first.",
+    "That's not a flaw.",
+    "It kept your ancestors alive."
+   ],
+   "start": 452.15,
+   "vo_end": 458.24,
+   "end": 458.69,
+   "chunk_t": [
+    452.15,
+    453.58,
+    455.02,
+    456.45
+   ]
+  },
+  {
+   "id": "F2",
+   "ch": "end",
+   "text": "But you get to decide what you carry home.",
+   "chunks": [
+    "But you get to decide",
+    "what you carry home."
+   ],
+   "start": 458.74,
+   "vo_end": 460.96,
+   "end": 461.41,
+   "chunk_t": [
+    458.74,
+    459.97
+   ]
+  },
+  {
+   "id": "F3",
+   "ch": "end",
+   "text": "Ninety-nine feathers. Next time, count them.",
+   "chunks": [
+    "Ninety-nine feathers.",
+    "Next time,",
+    "count them."
+   ],
+   "start": 461.46,
+   "vo_end": 464.31,
+   "end": 464.76,
+   "chunk_t": [
+    461.46,
+    462.41,
+    463.36
+   ]
+  },
+  {
+   "id": "F4",
+   "ch": "end",
+   "text": "The one-minute version of this story is on the channel, along with our deep dive on why crowds freeze. See you in the next one.",
+   "chunks": [
+    "The one-minute version of this",
+    "story is on the channel,",
+    "along with our deep dive",
+    "on why crowds freeze.",
+    "See you in the next one."
+   ],
+   "start": 464.81,
+   "vo_end": 472.64,
+   "end": 473.09,
+   "chunk_t": [
+    464.81,
+    466.38,
+    467.94,
+    469.51,
+    470.76
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "open",
+   "title": "Intro",
+   "start": 0
+  },
+  {
+   "id": "bad",
+   "title": "Bad is stronger than good",
+   "start": 35.01
+  },
+  {
+   "id": "brain",
+   "title": "Inside your head",
+   "start": 124.56
+  },
+  {
+   "id": "world",
+   "title": "How the internet feeds it",
+   "start": 208.71
+  },
+  {
+   "id": "twist",
+   "title": "The plot twist",
+   "start": 277.66
+  },
+  {
+   "id": "fix",
+   "title": "How to drop the rock",
+   "start": 364.4
+  },
+  {
+   "id": "end",
+   "title": "The takeaway",
+   "start": 449.55
+  }
+ ],
+ "end_screen": 473.84,
+ "sfx": [
+  {
+   "t": 0.5,
+   "file": "rubberduck-water-40/bubble_01.ogg",
+   "vol": 0.25,
+   "why": "hearts"
+  },
+  {
+   "t": 0.8,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "vol": 0.25,
+   "why": "hearts"
+  },
+  {
+   "t": 1.1,
+   "file": "rubberduck-water-40/bubble_03.ogg",
+   "vol": 0.25,
+   "why": "hearts"
+  },
+  {
+   "t": 1.4,
+   "file": "rubberduck-water-40/bubble_01.ogg",
+   "vol": 0.25,
+   "why": "hearts"
+  },
+  {
+   "t": 1.7,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "vol": 0.25,
+   "why": "hearts"
+  },
+  {
+   "t": 2.0,
+   "file": "rubberduck-water-40/bubble_03.ogg",
+   "vol": 0.25,
+   "why": "hearts"
+  },
+  {
+   "t": 2.3,
+   "file": "rubberduck-water-40/bubble_01.ogg",
+   "vol": 0.25,
+   "why": "hearts"
+  },
+  {
+   "t": 2.6,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "vol": 0.25,
+   "why": "hearts"
+  },
+  {
+   "t": 3.73,
+   "file": "kenney-impact/impactPlank_medium_000.ogg",
+   "vol": 0.7,
+   "why": "rock drops"
+  },
+  {
+   "t": 17.31,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.45,
+   "why": "title"
+  },
+  {
+   "t": 35.16,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 51.25,
+   "file": "kenney-impact/impactBell_heavy_000.ogg",
+   "vol": 0.3,
+   "why": "paper title"
+  },
+  {
+   "t": 54.85,
+   "file": "kenney-impact/impactPlank_medium_000.ogg",
+   "vol": 0.45,
+   "why": "scale tips"
+  },
+  {
+   "t": 87.15,
+   "file": "kenney-interface/error_004.ogg",
+   "vol": 0.35,
+   "why": "cockroach"
+  },
+  {
+   "t": 111.32,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.4,
+   "why": "coin"
+  },
+  {
+   "t": 120.36,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.45,
+   "why": "direction"
+  },
+  {
+   "t": 124.71,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 140.47,
+   "file": "kenney-interface/confirmation_003.ogg",
+   "vol": 0.35,
+   "why": "spike"
+  },
+  {
+   "t": 182.95,
+   "file": "kenney-interface/error_004.ogg",
+   "vol": 0.3,
+   "why": "snake"
+  },
+  {
+   "t": 208.86,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 212.87,
+   "file": "kenney-interface/switch_001.ogg",
+   "vol": 0.5,
+   "why": "plug in"
+  },
+  {
+   "t": 228.26,
+   "file": "kenney-interface/confirmation_003.ogg",
+   "vol": 0.4,
+   "why": "neg bar"
+  },
+  {
+   "t": 270.21,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.4,
+   "why": "comment box"
+  },
+  {
+   "t": 277.81,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 280.26,
+   "file": "kenney-jingles/jingles_PIZZI03.ogg",
+   "vol": 0.35,
+   "why": "plot twist"
+  },
+  {
+   "t": 298.24,
+   "file": "kenney-impact/impactBell_heavy_000.ogg",
+   "vol": 0.3,
+   "why": "2.9013"
+  },
+  {
+   "t": 312.88,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.5,
+   "why": "UNFOUNDED stamp"
+  },
+  {
+   "t": 318.2,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.5,
+   "why": "WITHDRAWN stamp"
+  },
+  {
+   "t": 355.8,
+   "file": "kenney-interface/confirmation_003.ogg",
+   "vol": 0.35,
+   "why": "positivity effect"
+  },
+  {
+   "t": 364.55,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 370.33,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 387.99,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 396.09,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 414.82,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 431.6,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 438.75,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 449.7,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 462.41,
+   "file": "kenney-impact/impactBell_heavy_000.ogg",
+   "vol": 0.25,
+   "why": "count them"
+  },
+  {
+   "t": 473.24,
+   "file": "kenney-jingles/jingles_PIZZI07.ogg",
+   "vol": 0.4,
+   "why": "end screen"
+  }
+ ],
+ "music": [
+  {
+   "file": "music/bgm-decisions.mp3",
+   "from": 0.0,
+   "to": 35.81,
+   "src_offset": 0.0,
+   "vol": 0.1,
+   "fade_in": 0.0,
+   "fade_out": 2.5
+  },
+  {
+   "file": "music/bgm-heartbreaking.mp3",
+   "from": 35.01,
+   "to": 125.36,
+   "src_offset": 0.0,
+   "vol": 0.09,
+   "fade_in": 2.0,
+   "fade_out": 2.5
+  },
+  {
+   "file": "music/bgm-investigations.mp3",
+   "from": 124.56,
+   "to": 215.06,
+   "src_offset": 0.0,
+   "vol": 0.09,
+   "fade_in": 2.0,
+   "fade_out": 2.5
+  },
+  {
+   "file": "music/bgm-investigations.mp3",
+   "from": 212.06,
+   "to": 278.46,
+   "src_offset": 0.0,
+   "vol": 0.09,
+   "fade_in": 2.0,
+   "fade_out": 2.5
+  },
+  {
+   "file": "music/bgm-decisions.mp3",
+   "from": 277.66,
+   "to": 363.16,
+   "src_offset": 0.0,
+   "vol": 0.09,
+   "fade_in": 2.0,
+   "fade_out": 2.5
+  },
+  {
+   "file": "music/bgm-decisions.mp3",
+   "from": 360.16,
+   "to": 365.2,
+   "src_offset": 0.0,
+   "vol": 0.09,
+   "fade_in": 2.0,
+   "fade_out": 2.5
+  },
+  {
+   "file": "music/bgm-carefree.mp3",
+   "from": 364.4,
+   "to": 489.64,
+   "src_offset": 0.0,
+   "vol": 0.1,
+   "fade_in": 2.0,
+   "fade_out": 2.5
+  }
+ ]
+}

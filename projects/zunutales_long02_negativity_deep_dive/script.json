@@ -1,0 +1,362 @@
+[
+ {
+  "id": "O1",
+  "ch": "open",
+  "text": "Ninety-nine people tell you your work is great. One person says it's cringe.",
+  "speed": 1.0
+ },
+ {
+  "id": "O2",
+  "ch": "open",
+  "text": "Three days later, which one are you still thinking about?",
+  "speed": 1.0
+ },
+ {
+  "id": "O3",
+  "ch": "open",
+  "text": "If you picked the one, you're not weak, and you're not broken.",
+  "speed": 1.0
+ },
+ {
+  "id": "O4",
+  "ch": "open",
+  "text": "You're running one of the oldest programs in the human brain. Psychologists call it the negativity bias.",
+  "speed": 1.0
+ },
+ {
+  "id": "O5",
+  "ch": "open",
+  "text": "In this video, we'll look at what it is, why your brain does it, how the internet is built around it, and a plot twist about a famous happiness number that turned out to be wrong.",
+  "speed": 1.0
+ },
+ {
+  "id": "O6",
+  "ch": "open",
+  "text": "This is Zunu's Brain Bugs. Let's weigh the rock.",
+  "speed": 1.0
+ },
+ {
+  "id": "A1",
+  "ch": "bad",
+  "text": "In two thousand and one, a team of psychologists led by Roy Baumeister reviewed decades of research, from relationships, to feedback, to everyday moods.",
+  "speed": 1.0
+ },
+ {
+  "id": "A2",
+  "ch": "bad",
+  "text": "They gave their paper a blunt title. Bad is stronger than good.",
+  "speed": 1.0
+ },
+ {
+  "id": "A3",
+  "ch": "bad",
+  "text": "Across area after area, bad things had bigger and longer-lasting effects than good things of the same size.",
+  "speed": 1.0
+ },
+ {
+  "id": "A3b",
+  "ch": "bad",
+  "text": "Bad first impressions also form faster than good ones, and they're harder to undo. One rude moment can outlast ten polite ones.",
+  "speed": 1.0
+ },
+ {
+  "id": "A4",
+  "ch": "bad",
+  "text": "A harsh word from a friend can outweigh a week of kind ones. One bad day at work can colour a whole month.",
+  "speed": 1.0
+ },
+ {
+  "id": "A5",
+  "ch": "bad",
+  "text": "That same year, psychologists Paul Rozin and Edward Royzman gave the pattern its name. Negativity bias.",
+  "speed": 1.0
+ },
+ {
+  "id": "A6",
+  "ch": "bad",
+  "text": "As Rozin put it, a single cockroach ruins a bowl of cherries. But a single cherry does nothing for a bowl of cockroaches.",
+  "speed": 1.0
+ },
+ {
+  "id": "A7",
+  "ch": "bad",
+  "text": "Bad stuff doesn't just weigh more. It spreads.",
+  "speed": 1.0
+ },
+ {
+  "id": "A7b",
+  "ch": "bad",
+  "text": "Quick test. Think about yesterday. What's the first moment that pops into your head? If it's the annoying one, welcome. That's the bias, live.",
+  "speed": 1.0
+ },
+ {
+  "id": "A8",
+  "ch": "bad",
+  "text": "You can even see it with money. In classic work by Daniel Kahneman and Amos Tversky, losing a sum of money felt roughly twice as strong as winning the same amount.",
+  "speed": 1.0
+ },
+ {
+  "id": "A9",
+  "ch": "bad",
+  "text": "Researchers still debate exactly how big that gap is. But the direction keeps showing up.",
+  "speed": 1.0
+ },
+ {
+  "id": "B1",
+  "ch": "brain",
+  "text": "So what's happening inside your head?",
+  "speed": 1.0
+ },
+ {
+  "id": "B2",
+  "ch": "brain",
+  "text": "In one experiment from nineteen ninety-eight, researchers recorded people's brain activity while they looked at pictures. Some pleasant, some unpleasant, some neutral.",
+  "speed": 1.0
+ },
+ {
+  "id": "B3",
+  "ch": "brain",
+  "text": "Within a fraction of a second, the brain responded more strongly to the unpleasant pictures. The bad stuff was simply louder.",
+  "speed": 1.0
+ },
+ {
+  "id": "B4",
+  "ch": "brain",
+  "text": "And it's not just a lab thing. In twenty nineteen, a study across seventeen countries, on six continents, measured people's skin and heart responses while they watched real news clips.",
+  "speed": 1.0
+ },
+ {
+  "id": "B5",
+  "ch": "brain",
+  "text": "On average, negative stories set bodies off more than positive ones.",
+  "speed": 1.0
+ },
+ {
+  "id": "B5b",
+  "ch": "brain",
+  "text": "But, and this matters, not everyone reacted the same way. Hold on to that. It comes back in the plot twist.",
+  "speed": 1.0
+ },
+ {
+  "id": "B6",
+  "ch": "brain",
+  "text": "Why would a brain be built like this? The leading explanation is survival.",
+  "speed": 1.0
+ },
+ {
+  "id": "B7",
+  "ch": "brain",
+  "text": "For our ancestors, missing a berry meant a hungry afternoon. Missing a snake meant there was no afternoon.",
+  "speed": 1.0
+ },
+ {
+  "id": "B8",
+  "ch": "brain",
+  "text": "A brain that over-reacted to danger was annoying. A brain that under-reacted to danger didn't get to be anyone's great-great-grandparent.",
+  "speed": 1.0
+ },
+ {
+  "id": "B9",
+  "ch": "brain",
+  "text": "We are the descendants of the worriers.",
+  "speed": 1.0
+ },
+ {
+  "id": "B9b",
+  "ch": "brain",
+  "text": "Our ancestors didn't need to be happy. They needed to be alive. And the brain they passed down still runs that old rule. Better safe than sorry.",
+  "speed": 1.0
+ },
+ {
+  "id": "C1",
+  "ch": "world",
+  "text": "Now take that ancient program, and plug it into a phone.",
+  "speed": 1.0
+ },
+ {
+  "id": "C2",
+  "ch": "world",
+  "text": "In twenty twenty-three, researchers analysed over a hundred thousand headline tests from the news site Upworthy, where readers were randomly shown different headlines for the same story.",
+  "speed": 1.0
+ },
+ {
+  "id": "C3",
+  "ch": "world",
+  "text": "Negative words won. In an average headline, each extra negative word raised the click rate by about two percent. Each positive word lowered it.",
+  "speed": 1.0
+ },
+ {
+  "id": "C3b",
+  "ch": "world",
+  "text": "And not all bad words worked the same. Words linked to sadness pulled people in, while fear words actually pushed clicks down.",
+  "speed": 1.0
+ },
+ {
+  "id": "C4",
+  "ch": "world",
+  "text": "Multiply that across billions of clicks, and you get a feed that leans dark. Not because anyone planned it. Because we click on it.",
+  "speed": 1.0
+ },
+ {
+  "id": "C4b",
+  "ch": "world",
+  "text": "It's not just the news. One one-star review jumps out among fifty five-star ones. One angry reply feels louder than a hundred quiet likes.",
+  "speed": 1.0
+ },
+ {
+  "id": "C5",
+  "ch": "world",
+  "text": "Your brain finds the rock. And the internet has learned to hand you more rocks.",
+  "speed": 1.0
+ },
+ {
+  "id": "C5b",
+  "ch": "world",
+  "text": "So tell me in the comments. What's one comment you still remember, good or bad? Let's see which kind wins.",
+  "speed": 1.0
+ },
+ {
+  "id": "D1",
+  "ch": "twist",
+  "text": "Now, the plot twist.",
+  "speed": 1.0
+ },
+ {
+  "id": "D2",
+  "ch": "twist",
+  "text": "Maybe you've heard there's a magic ratio. That you need about three good moments for every bad one, to flourish. Some versions say five.",
+  "speed": 1.0
+ },
+ {
+  "id": "D3",
+  "ch": "twist",
+  "text": "The three-to-one idea came from a famous paper in two thousand and five, with a very precise-sounding number. Two point nine zero one three.",
+  "speed": 1.0
+ },
+ {
+  "id": "D4",
+  "ch": "twist",
+  "text": "Then a graduate student named Nick Brown teamed up with physicist Alan Sokal and psychologist Harris Friedman, and checked the maths.",
+  "speed": 1.0
+ },
+ {
+  "id": "D5",
+  "ch": "twist",
+  "text": "Their verdict? The number was unfounded. The equations behind it didn't fit human emotions. And in twenty thirteen, the journal formally withdrew the mathematical model.",
+  "speed": 1.0
+ },
+ {
+  "id": "D5b",
+  "ch": "twist",
+  "text": "It's a good reminder. A precise-looking number isn't the same as a true one.",
+  "speed": 1.0
+ },
+ {
+  "id": "D6",
+  "ch": "twist",
+  "text": "The five-to-one figure comes from research on couples. It's a rough guide, not a law of nature.",
+  "speed": 1.0
+ },
+ {
+  "id": "D7",
+  "ch": "twist",
+  "text": "So there's no magic number. But here's the hopeful part.",
+  "speed": 1.0
+ },
+ {
+  "id": "D8",
+  "ch": "twist",
+  "text": "In that seventeen-country news study, plenty of people showed no negativity bias at all, and some even leaned positive.",
+  "speed": 1.0
+ },
+ {
+  "id": "D9",
+  "ch": "twist",
+  "text": "And as people get older, research by Laura Carstensen and others finds they tend to pay more attention to the good, and remember more of it. Psychologists call it the positivity effect.",
+  "speed": 1.0
+ },
+ {
+  "id": "D10",
+  "ch": "twist",
+  "text": "The bias is real. But it isn't fixed. Brains can learn to carry the feathers too.",
+  "speed": 1.0
+ },
+ {
+  "id": "E1",
+  "ch": "fix",
+  "text": "So how do you stop one rock from ruining your week?",
+  "speed": 1.0
+ },
+ {
+  "id": "E2",
+  "ch": "fix",
+  "text": "One. Weigh the rock. Ask yourself, is this one person right, or just loud? One comment out of a hundred is data from one person.",
+  "speed": 1.0
+ },
+ {
+  "id": "E2b",
+  "ch": "fix",
+  "text": "Then go and find the other ninety-nine. Actually scroll back and read a few. Your brain needs evidence, not just a pep talk.",
+  "speed": 1.0
+ },
+ {
+  "id": "E3",
+  "ch": "fix",
+  "text": "Two. Take the lesson, leave the sting. If the criticism has something real in it, keep that part, and put the rest down.",
+  "speed": 1.0
+ },
+ {
+  "id": "E4",
+  "ch": "fix",
+  "text": "Three. Savour the good on purpose. Your brain grabs bad moments automatically. Good ones need a few extra seconds of attention to stick.",
+  "speed": 1.0
+ },
+ {
+  "id": "E4b",
+  "ch": "fix",
+  "text": "Psychologists call this savouring. Telling a friend about a good moment, or replaying it for a few seconds, gives it more room to stay.",
+  "speed": 1.0
+ },
+ {
+  "id": "E5",
+  "ch": "fix",
+  "text": "Four. Try the three good things exercise. Each night, write down three things that went well, and why. In one well-known study, it lifted people's mood for months. Later studies found smaller effects, so treat it as an experiment, not a cure.",
+  "speed": 1.0
+ },
+ {
+  "id": "E6",
+  "ch": "fix",
+  "text": "Five. Curate your feed. If an app keeps handing you rocks, you're allowed to mute, unfollow, and close it.",
+  "speed": 1.0
+ },
+ {
+  "id": "E7",
+  "ch": "fix",
+  "text": "And six. When you give feedback, remember how heavy your words land. Be specific, be kind, and if you have to hand someone a rock, hand them a few feathers with it.",
+  "speed": 1.0
+ },
+ {
+  "id": "F1",
+  "ch": "end",
+  "text": "Your brain will always notice the rock first. That's not a flaw. It kept your ancestors alive.",
+  "speed": 1.0
+ },
+ {
+  "id": "F2",
+  "ch": "end",
+  "text": "But you get to decide what you carry home.",
+  "speed": 1.0
+ },
+ {
+  "id": "F3",
+  "ch": "end",
+  "text": "Ninety-nine feathers. Next time, count them.",
+  "speed": 1.0
+ },
+ {
+  "id": "F4",
+  "ch": "end",
+  "text": "The one-minute version of this story is on the channel, along with our deep dive on why crowds freeze. See you in the next one.",
+  "speed": 1.0
+ }
+]
