@@ -1,0 +1,263 @@
+[
+ {
+  "id": "O1",
+  "ch": "open",
+  "text": "A man collapses on a busy street. Twenty people see it happen.",
+  "speed": 1.0
+ },
+ {
+  "id": "O2",
+  "ch": "open",
+  "text": "And all twenty have the exact same thought.",
+  "speed": 1.0
+ },
+ {
+  "id": "O3",
+  "ch": "open",
+  "text": "Someone else will call.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "O3b",
+  "ch": "open",
+  "text": "Someone else will call.",
+  "voice": "am_adam",
+  "speed": 1.0
+ },
+ {
+  "id": "O3c",
+  "ch": "open",
+  "text": "Someone else will call.",
+  "voice": "bf_emma",
+  "speed": 1.05
+ },
+ {
+  "id": "O4",
+  "ch": "open",
+  "text": "Psychologists call this the bystander effect. It's one of the most famous ideas in all of psychology.",
+  "speed": 1.0
+ },
+ {
+  "id": "O5",
+  "ch": "open",
+  "text": "But the story that made it famous isn't quite true. And the real science is stranger, and far more hopeful, than you've probably heard.",
+  "speed": 1.0
+ },
+ {
+  "id": "O6",
+  "ch": "open",
+  "text": "This is Zunu's Brain Bugs. Let's take this one apart.",
+  "speed": 1.0
+ },
+ {
+  "id": "A1",
+  "ch": "legend",
+  "text": "New York, March, nineteen sixty-four. A young woman named Kitty Genovese is attacked outside her apartment, late at night. She does not survive.",
+  "speed": 1.0
+ },
+ {
+  "id": "A2",
+  "ch": "legend",
+  "text": "Two weeks later, the New York Times publishes a shocking claim. Thirty-eight neighbors saw or heard the attack. And not one of them called the police.",
+  "speed": 1.0
+ },
+ {
+  "id": "A3",
+  "ch": "legend",
+  "text": "The story spread around the world. People everywhere asked the same question. What is wrong with us?",
+  "speed": 1.0
+ },
+ {
+  "id": "A4",
+  "ch": "legend",
+  "text": "But later investigations found the story was badly exaggerated. Most neighbors couldn't see what was happening. Some thought it was just an argument. And her friend Sophia Farrar ran to her, and held her, until help arrived.",
+  "speed": 1.0
+ },
+ {
+  "id": "A5",
+  "ch": "legend",
+  "text": "Decades later, the Times itself called its original reporting flawed.",
+  "speed": 1.0
+ },
+ {
+  "id": "A6",
+  "ch": "legend",
+  "text": "So the legend was wrong. But it pushed two young psychologists to ask a better question. Does a crowd really change what we do?",
+  "speed": 1.0
+ },
+ {
+  "id": "B1",
+  "ch": "lab",
+  "text": "In nineteen sixty-eight, John Darley and Bibb Latane invited students to a group discussion over an intercom. Each student sat alone, in a small room.",
+  "speed": 1.0
+ },
+ {
+  "id": "B2",
+  "ch": "lab",
+  "text": "Partway through, one voice starts to sound like he's having a seizure. It's only a recording. But the students don't know that.",
+  "speed": 1.0
+ },
+ {
+  "id": "B3",
+  "ch": "lab",
+  "text": "When a student believed they were the only one listening, about eighty-five percent went for help within the first minute.",
+  "speed": 1.0
+ },
+ {
+  "id": "B4",
+  "ch": "lab",
+  "text": "When they believed four other people could hear it too, that dropped to about thirty-one percent.",
+  "speed": 1.0
+ },
+ {
+  "id": "B5",
+  "ch": "lab",
+  "text": "Same emergency. Same voice. The only difference was how many others they thought were there.",
+  "speed": 1.0
+ },
+ {
+  "id": "B6",
+  "ch": "lab",
+  "text": "In another study, a waiting room slowly filled with smoke. When people were alone, about three in four reported it.",
+  "speed": 1.0
+ },
+ {
+  "id": "B7",
+  "ch": "lab",
+  "text": "But sitting next to two strangers who calmly ignored the smoke, only about one in ten did. Most just kept filling in their forms.",
+  "speed": 1.0
+ },
+ {
+  "id": "C1",
+  "ch": "why",
+  "text": "So why does a crowd freeze? Psychologists point to three hidden forces.",
+  "speed": 1.0
+ },
+ {
+  "id": "C2",
+  "ch": "why",
+  "text": "Number one. Diffusion of responsibility. When you're alone, the job is a hundred percent yours. In a crowd, it feels shared out. Until it feels like nobody's job at all.",
+  "speed": 1.0
+ },
+ {
+  "id": "C3",
+  "ch": "why",
+  "text": "Number two. Pluralistic ignorance. Everyone glances at everyone else, to check if this is serious. Everyone looks calm. So everyone decides it must be fine.",
+  "speed": 1.0
+ },
+ {
+  "id": "C4",
+  "ch": "why",
+  "text": "But they're all faking calm. For exactly the same reason you are.",
+  "speed": 1.0
+ },
+ {
+  "id": "C5",
+  "ch": "why",
+  "text": "Number three. Fear of embarrassment. What if I'm wrong? What if I make a scene, for nothing?",
+  "speed": 1.0
+ },
+ {
+  "id": "C6",
+  "ch": "why",
+  "text": "Latane and Darley described helping as five steps. Notice something. Decide it's an emergency. Decide it's your job. Know what to do. And then, actually do it.",
+  "speed": 1.0
+ },
+ {
+  "id": "C7",
+  "ch": "why",
+  "text": "A crowd can trip you up at every single step.",
+  "speed": 1.0
+ },
+ {
+  "id": "D1",
+  "ch": "twist",
+  "text": "Now here's the part most videos leave out.",
+  "speed": 1.0
+ },
+ {
+  "id": "D2",
+  "ch": "twist",
+  "text": "In twenty eleven, researchers combined the results of more than a hundred experiments. The bystander effect was real. But it got weaker when the danger was obvious.",
+  "speed": 1.0
+ },
+ {
+  "id": "D3",
+  "ch": "twist",
+  "text": "And in twenty twenty, a team led by Richard Philpot studied real security camera footage. Two hundred and nineteen public fights and arguments, in three cities, on three continents.",
+  "speed": 1.0
+ },
+ {
+  "id": "D4",
+  "ch": "twist",
+  "text": "In about nine out of ten of them, at least one bystander stepped in.",
+  "speed": 1.0
+ },
+ {
+  "id": "D5",
+  "ch": "twist",
+  "text": "How can both be true? Because each person in a crowd may be a little less likely to act. But a crowd has many people. And it only takes one.",
+  "speed": 1.0
+ },
+ {
+  "id": "D6",
+  "ch": "twist",
+  "text": "The crowd isn't the problem. The freeze is. And a freeze can be broken.",
+  "speed": 1.0
+ },
+ {
+  "id": "E1",
+  "ch": "fix",
+  "text": "So here's how to break it.",
+  "speed": 1.0
+ },
+ {
+  "id": "E2",
+  "ch": "fix",
+  "text": "One. If you're not sure it's serious, treat it as if it is. Checking is cheap. Being wrong is fine.",
+  "speed": 1.0
+ },
+ {
+  "id": "E3",
+  "ch": "fix",
+  "text": "Two. Take the job, out loud. Say, I'm calling an ambulance. That one sentence ends the waiting, for everyone.",
+  "speed": 1.0
+ },
+ {
+  "id": "E4",
+  "ch": "fix",
+  "text": "Three. Don't shout, somebody help. Point at one person, and give them one task. You, in the red hat, call an ambulance. You, in the blue jacket, find a first aid kit.",
+  "speed": 1.0
+ },
+ {
+  "id": "E5",
+  "ch": "fix",
+  "text": "Four. When you call, say where you are first. Help can't come if it can't find you.",
+  "speed": 1.0
+ },
+ {
+  "id": "E6",
+  "ch": "fix",
+  "text": "And if you're the one who needs help? Do the same thing. Pick one face in the crowd. Look right at them. And ask them, directly.",
+  "speed": 1.0
+ },
+ {
+  "id": "F1",
+  "ch": "end",
+  "text": "So the next time you see a crowd standing still, remember. They're not heartless. They're waiting. Just like you would.",
+  "speed": 1.0
+ },
+ {
+  "id": "F2",
+  "ch": "end",
+  "text": "Be the one who points.",
+  "speed": 1.0
+ },
+ {
+  "id": "F3",
+  "ch": "end",
+  "text": "The one-minute version of this story is on the channel, along with more of Zunu's Brain Bugs. See you in the next one.",
+  "speed": 1.0
+ }
+]

@@ -1,0 +1,1233 @@
+{
+ "title": "ZunuTales Brain Bugs \u2014 The Bystander Effect (deep dive)",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 331.11
+ },
+ "lines": [
+  {
+   "id": "O1",
+   "ch": "open",
+   "text": "A man collapses on a busy street. Twenty people see it happen.",
+   "chunks": [
+    "A man collapses on a busy street.",
+    "Twenty people see it happen."
+   ],
+   "start": 0.4,
+   "vo_end": 4.29,
+   "end": 4.74,
+   "chunk_t": [
+    0.4,
+    2.67
+   ]
+  },
+  {
+   "id": "O2",
+   "ch": "open",
+   "text": "And all twenty have the exact same thought.",
+   "chunks": [
+    "And all twenty have",
+    "the exact same thought."
+   ],
+   "start": 4.79,
+   "vo_end": 7.02,
+   "end": 7.47,
+   "chunk_t": [
+    4.79,
+    5.9
+   ]
+  },
+  {
+   "id": "O3",
+   "ch": "open",
+   "text": "Someone else will call.",
+   "chunks": [
+    "Someone else will call."
+   ],
+   "start": 7.52,
+   "vo_end": 9.25,
+   "end": 9.7,
+   "chunk_t": [
+    7.52
+   ]
+  },
+  {
+   "id": "O4",
+   "ch": "open",
+   "text": "Psychologists call this the bystander effect. It's one of the most famous ideas in all of psychology.",
+   "chunks": [
+    "Psychologists call this the bystander effect.",
+    "It's one of the most",
+    "famous ideas in all of psychology."
+   ],
+   "start": 9.75,
+   "vo_end": 16.52,
+   "end": 16.97,
+   "chunk_t": [
+    9.75,
+    12.14,
+    14.13
+   ]
+  },
+  {
+   "id": "O5",
+   "ch": "open",
+   "text": "But the story that made it famous isn't quite true. And the real science is stranger, and far more hopeful, than you've probably heard.",
+   "chunks": [
+    "But the story that made",
+    "it famous isn't quite true.",
+    "And the real science is stranger,",
+    "and far more hopeful,",
+    "than you've probably heard."
+   ],
+   "start": 17.02,
+   "vo_end": 25.39,
+   "end": 25.84,
+   "chunk_t": [
+    17.02,
+    18.76,
+    20.51,
+    22.6,
+    24.0
+   ]
+  },
+  {
+   "id": "O6",
+   "ch": "open",
+   "text": "This is Zunu's Brain Bugs. Let's take this one apart.",
+   "chunks": [
+    "This is Zunu's Brain Bugs.",
+    "Let's take this one apart."
+   ],
+   "start": 25.89,
+   "vo_end": 29.33,
+   "end": 29.78,
+   "chunk_t": [
+    25.89,
+    27.61
+   ]
+  },
+  {
+   "id": "A1",
+   "ch": "legend",
+   "text": "New York, March, nineteen sixty-four. A young woman named Kitty Genovese is attacked outside her apartment, late at night. She does not survive.",
+   "chunks": [
+    "New York,",
+    "March,",
+    "nineteen sixty-four.",
+    "A young woman named Kitty",
+    "Genovese is attacked outside her apartment,",
+    "late at night.",
+    "She does not survive."
+   ],
+   "start": 32.43,
+   "vo_end": 42.5,
+   "end": 42.95,
+   "chunk_t": [
+    32.43,
+    33.31,
+    33.74,
+    34.62,
+    36.81,
+    39.44,
+    40.75
+   ]
+  },
+  {
+   "id": "A2",
+   "ch": "legend",
+   "text": "Two weeks later, the New York Times publishes a shocking claim. Thirty-eight neighbors saw or heard the attack. And not one of them called the police.",
+   "chunks": [
+    "Two weeks later,",
+    "the New York Times",
+    "publishes a shocking claim.",
+    "Thirty-eight neighbors saw or heard the attack.",
+    "And not one of",
+    "them called the police."
+   ],
+   "start": 43.0,
+   "vo_end": 52.04,
+   "end": 52.49,
+   "chunk_t": [
+    43.0,
+    44.04,
+    45.43,
+    46.82,
+    49.26,
+    50.65
+   ]
+  },
+  {
+   "id": "A3",
+   "ch": "legend",
+   "text": "The story spread around the world. People everywhere asked the same question. What is wrong with us?",
+   "chunks": [
+    "The story spread around the world.",
+    "People everywhere asked the same question.",
+    "What is wrong with us?"
+   ],
+   "start": 52.54,
+   "vo_end": 58.75,
+   "end": 59.2,
+   "chunk_t": [
+    52.54,
+    54.73,
+    56.92
+   ]
+  },
+  {
+   "id": "A4",
+   "ch": "legend",
+   "text": "But later investigations found the story was badly exaggerated. Most neighbors couldn't see what was happening. Some thought it was just an argument. And her friend Sophia Farrar ran to her, and held her, until help arrived.",
+   "chunks": [
+    "But later investigations found the",
+    "story was badly exaggerated.",
+    "Most neighbors couldn't see what was happening.",
+    "Some thought it was just an argument.",
+    "And her friend Sophia",
+    "Farrar ran to her,",
+    "and held her,",
+    "until help arrived."
+   ],
+   "start": 59.25,
+   "vo_end": 74.11,
+   "end": 74.56,
+   "chunk_t": [
+    59.25,
+    61.26,
+    62.86,
+    65.68,
+    68.49,
+    70.09,
+    71.7,
+    72.91
+   ]
+  },
+  {
+   "id": "A5",
+   "ch": "legend",
+   "text": "Decades later, the Times itself called its original reporting flawed.",
+   "chunks": [
+    "Decades later,",
+    "the Times itself called",
+    "its original reporting flawed."
+   ],
+   "start": 74.61,
+   "vo_end": 79.1,
+   "end": 79.55,
+   "chunk_t": [
+    74.61,
+    75.51,
+    77.3
+   ]
+  },
+  {
+   "id": "A6",
+   "ch": "legend",
+   "text": "So the legend was wrong. But it pushed two young psychologists to ask a better question. Does a crowd really change what we do?",
+   "chunks": [
+    "So the legend was wrong.",
+    "But it pushed two young",
+    "psychologists to ask a better question.",
+    "Does a crowd really",
+    "change what we do?"
+   ],
+   "start": 79.6,
+   "vo_end": 87.91,
+   "end": 88.36,
+   "chunk_t": [
+    79.6,
+    81.33,
+    83.06,
+    85.14,
+    86.53
+   ]
+  },
+  {
+   "id": "B1",
+   "ch": "lab",
+   "text": "In nineteen sixty-eight, John Darley and Bibb Latane invited students to a group discussion over an intercom. Each student sat alone, in a small room.",
+   "chunks": [
+    "In nineteen sixty-eight,",
+    "John Darley and Bibb Latane",
+    "invited students to a group",
+    "discussion over an intercom.",
+    "Each student sat alone,",
+    "in a small room."
+   ],
+   "start": 91.01,
+   "vo_end": 101.45,
+   "end": 101.9,
+   "chunk_t": [
+    91.01,
+    92.26,
+    94.35,
+    96.44,
+    98.11,
+    99.78
+   ]
+  },
+  {
+   "id": "B2",
+   "ch": "lab",
+   "text": "Partway through, one voice starts to sound like he's having a seizure. It's only a recording. But the students don't know that.",
+   "chunks": [
+    "Partway through,",
+    "one voice starts to sound",
+    "like he's having a seizure.",
+    "It's only a recording.",
+    "But the students don't know that."
+   ],
+   "start": 101.95,
+   "vo_end": 109.48,
+   "end": 109.93,
+   "chunk_t": [
+    101.95,
+    102.63,
+    104.35,
+    106.06,
+    107.43
+   ]
+  },
+  {
+   "id": "B3",
+   "ch": "lab",
+   "text": "When a student believed they were the only one listening, about eighty-five percent went for help within the first minute.",
+   "chunks": [
+    "When a student believed they",
+    "were the only one listening,",
+    "about eighty-five percent went for",
+    "help within the first minute."
+   ],
+   "start": 109.98,
+   "vo_end": 116.69,
+   "end": 117.14,
+   "chunk_t": [
+    109.98,
+    111.66,
+    113.33,
+    115.01
+   ]
+  },
+  {
+   "id": "B4",
+   "ch": "lab",
+   "text": "When they believed four other people could hear it too, that dropped to about thirty-one percent.",
+   "chunks": [
+    "When they believed four other",
+    "people could hear it too,",
+    "that dropped to about thirty-one percent."
+   ],
+   "start": 117.19,
+   "vo_end": 122.76,
+   "end": 123.21,
+   "chunk_t": [
+    117.19,
+    118.93,
+    120.67
+   ]
+  },
+  {
+   "id": "B5",
+   "ch": "lab",
+   "text": "Same emergency. Same voice. The only difference was how many others they thought were there.",
+   "chunks": [
+    "Same emergency.",
+    "Same voice.",
+    "The only difference was how",
+    "many others they thought were there."
+   ],
+   "start": 123.26,
+   "vo_end": 129.24,
+   "end": 129.69,
+   "chunk_t": [
+    123.26,
+    124.06,
+    124.85,
+    126.85
+   ]
+  },
+  {
+   "id": "B6",
+   "ch": "lab",
+   "text": "In another study, a waiting room slowly filled with smoke. When people were alone, about three in four reported it.",
+   "chunks": [
+    "In another study,",
+    "a waiting room slowly filled with smoke.",
+    "When people were alone,",
+    "about three in four reported it."
+   ],
+   "start": 129.74,
+   "vo_end": 136.87,
+   "end": 137.32,
+   "chunk_t": [
+    129.74,
+    130.81,
+    133.31,
+    134.73
+   ]
+  },
+  {
+   "id": "B7",
+   "ch": "lab",
+   "text": "But sitting next to two strangers who calmly ignored the smoke, only about one in ten did. Most just kept filling in their forms.",
+   "chunks": [
+    "But sitting next to two",
+    "strangers who calmly ignored the smoke,",
+    "only about one in ten did.",
+    "Most just kept filling in their forms."
+   ],
+   "start": 137.37,
+   "vo_end": 146.06,
+   "end": 146.51,
+   "chunk_t": [
+    137.37,
+    139.18,
+    141.35,
+    143.53
+   ]
+  },
+  {
+   "id": "C1",
+   "ch": "why",
+   "text": "So why does a crowd freeze? Psychologists point to three hidden forces.",
+   "chunks": [
+    "So why does a crowd freeze?",
+    "Psychologists point to three hidden forces."
+   ],
+   "start": 149.16,
+   "vo_end": 154.02,
+   "end": 154.47,
+   "chunk_t": [
+    149.16,
+    151.59
+   ]
+  },
+  {
+   "id": "C2",
+   "ch": "why",
+   "text": "Number one. Diffusion of responsibility. When you're alone, the job is a hundred percent yours. In a crowd, it feels shared out. Until it feels like nobody's job at all.",
+   "chunks": [
+    "Number one.",
+    "Diffusion of responsibility.",
+    "When you're alone,",
+    "the job is a hundred percent yours.",
+    "In a crowd,",
+    "it feels shared out.",
+    "Until it feels like",
+    "nobody's job at all."
+   ],
+   "start": 154.52,
+   "vo_end": 166.6,
+   "end": 167.05,
+   "chunk_t": [
+    154.52,
+    155.33,
+    156.53,
+    157.74,
+    160.56,
+    161.77,
+    163.38,
+    164.99
+   ]
+  },
+  {
+   "id": "C3",
+   "ch": "why",
+   "text": "Number two. Pluralistic ignorance. Everyone glances at everyone else, to check if this is serious. Everyone looks calm. So everyone decides it must be fine.",
+   "chunks": [
+    "Number two.",
+    "Pluralistic ignorance.",
+    "Everyone glances at everyone else,",
+    "to check if this is serious.",
+    "Everyone looks calm.",
+    "So everyone decides it must be fine."
+   ],
+   "start": 167.1,
+   "vo_end": 178.11,
+   "end": 178.56,
+   "chunk_t": [
+    167.1,
+    167.98,
+    168.86,
+    171.06,
+    173.71,
+    175.03
+   ]
+  },
+  {
+   "id": "C4",
+   "ch": "why",
+   "text": "But they're all faking calm. For exactly the same reason you are.",
+   "chunks": [
+    "But they're all faking calm.",
+    "For exactly the same reason you are."
+   ],
+   "start": 178.61,
+   "vo_end": 182.65,
+   "end": 183.1,
+   "chunk_t": [
+    178.61,
+    180.29
+   ]
+  },
+  {
+   "id": "C5",
+   "ch": "why",
+   "text": "Number three. Fear of embarrassment. What if I'm wrong? What if I make a scene, for nothing?",
+   "chunks": [
+    "Number three.",
+    "Fear of embarrassment.",
+    "What if I'm wrong?",
+    "What if I make a scene,",
+    "for nothing?"
+   ],
+   "start": 183.15,
+   "vo_end": 188.31,
+   "end": 188.76,
+   "chunk_t": [
+    183.15,
+    183.76,
+    184.67,
+    185.88,
+    187.7
+   ]
+  },
+  {
+   "id": "C6",
+   "ch": "why",
+   "text": "Latane and Darley described helping as five steps. Notice something. Decide it's an emergency. Decide it's your job. Know what to do. And then, actually do it.",
+   "chunks": [
+    "Latane and Darley described",
+    "helping as five steps.",
+    "Notice something.",
+    "Decide it's an emergency.",
+    "Decide it's your job.",
+    "Know what to do.",
+    "And then,",
+    "actually do it."
+   ],
+   "start": 188.81,
+   "vo_end": 199.97,
+   "end": 200.42,
+   "chunk_t": [
+    188.81,
+    190.46,
+    192.12,
+    192.94,
+    194.6,
+    196.25,
+    197.9,
+    198.73
+   ]
+  },
+  {
+   "id": "C7",
+   "ch": "why",
+   "text": "A crowd can trip you up at every single step.",
+   "chunks": [
+    "A crowd can trip you",
+    "up at every single step."
+   ],
+   "start": 200.47,
+   "vo_end": 203.01,
+   "end": 203.46,
+   "chunk_t": [
+    200.47,
+    201.74
+   ]
+  },
+  {
+   "id": "D1",
+   "ch": "twist",
+   "text": "Now here's the part most videos leave out.",
+   "chunks": [
+    "Now here's the part",
+    "most videos leave out."
+   ],
+   "start": 206.11,
+   "vo_end": 208.62,
+   "end": 209.07,
+   "chunk_t": [
+    206.11,
+    207.37
+   ]
+  },
+  {
+   "id": "D2",
+   "ch": "twist",
+   "text": "In twenty eleven, researchers combined the results of more than a hundred experiments. The bystander effect was real. But it got weaker when the danger was obvious.",
+   "chunks": [
+    "In twenty eleven,",
+    "researchers combined the results of",
+    "more than a hundred experiments.",
+    "The bystander effect was real.",
+    "But it got weaker when",
+    "the danger was obvious."
+   ],
+   "start": 209.12,
+   "vo_end": 220.1,
+   "end": 220.55,
+   "chunk_t": [
+    209.12,
+    210.34,
+    212.37,
+    214.41,
+    216.44,
+    218.47
+   ]
+  },
+  {
+   "id": "D3",
+   "ch": "twist",
+   "text": "And in twenty twenty, a team led by Richard Philpot studied real security camera footage. Two hundred and nineteen public fights and arguments, in three cities, on three continents.",
+   "chunks": [
+    "And in twenty twenty,",
+    "a team led by Richard",
+    "Philpot studied real security camera footage.",
+    "Two hundred and nineteen",
+    "public fights and arguments,",
+    "in three cities,",
+    "on three continents."
+   ],
+   "start": 220.6,
+   "vo_end": 233.03,
+   "end": 233.48,
+   "chunk_t": [
+    220.6,
+    222.31,
+    224.46,
+    227.03,
+    228.74,
+    230.46,
+    231.74
+   ]
+  },
+  {
+   "id": "D4",
+   "ch": "twist",
+   "text": "In about nine out of ten of them, at least one bystander stepped in.",
+   "chunks": [
+    "In about nine out",
+    "of ten of them,",
+    "at least one bystander stepped in."
+   ],
+   "start": 233.53,
+   "vo_end": 237.61,
+   "end": 238.06,
+   "chunk_t": [
+    233.53,
+    234.7,
+    235.86
+   ]
+  },
+  {
+   "id": "D5",
+   "ch": "twist",
+   "text": "How can both be true? Because each person in a crowd may be a little less likely to act. But a crowd has many people. And it only takes one.",
+   "chunks": [
+    "How can both be true?",
+    "Because each person in a",
+    "crowd may be a little",
+    "less likely to act.",
+    "But a crowd has many people.",
+    "And it only takes one."
+   ],
+   "start": 238.11,
+   "vo_end": 247.19,
+   "end": 247.64,
+   "chunk_t": [
+    238.11,
+    239.62,
+    241.14,
+    242.65,
+    243.86,
+    245.68
+   ]
+  },
+  {
+   "id": "D6",
+   "ch": "twist",
+   "text": "The crowd isn't the problem. The freeze is. And a freeze can be broken.",
+   "chunks": [
+    "The crowd isn't the problem.",
+    "The freeze is.",
+    "And a freeze can be broken."
+   ],
+   "start": 247.69,
+   "vo_end": 252.24,
+   "end": 252.69,
+   "chunk_t": [
+    247.69,
+    249.31,
+    250.29
+   ]
+  },
+  {
+   "id": "E1",
+   "ch": "fix",
+   "text": "So here's how to break it.",
+   "chunks": [
+    "So here's how to break it."
+   ],
+   "start": 255.34,
+   "vo_end": 256.76,
+   "end": 257.21,
+   "chunk_t": [
+    255.34
+   ]
+  },
+  {
+   "id": "E2",
+   "ch": "fix",
+   "text": "One. If you're not sure it's serious, treat it as if it is. Checking is cheap. Being wrong is fine.",
+   "chunks": [
+    "One.",
+    "If you're not sure it's serious,",
+    "treat it as if it is.",
+    "Checking is cheap.",
+    "Being wrong is fine."
+   ],
+   "start": 257.26,
+   "vo_end": 263.09,
+   "end": 263.54,
+   "chunk_t": [
+    257.26,
+    257.55,
+    259.3,
+    261.05,
+    261.92
+   ]
+  },
+  {
+   "id": "E3",
+   "ch": "fix",
+   "text": "Two. Take the job, out loud. Say, I'm calling an ambulance. That one sentence ends the waiting, for everyone.",
+   "chunks": [
+    "Two.",
+    "Take the job,",
+    "out loud.",
+    "Say,",
+    "I'm calling an ambulance.",
+    "That one sentence ends the waiting,",
+    "for everyone."
+   ],
+   "start": 263.59,
+   "vo_end": 270.85,
+   "end": 271.3,
+   "chunk_t": [
+    263.59,
+    263.97,
+    265.12,
+    265.88,
+    266.26,
+    267.79,
+    270.09
+   ]
+  },
+  {
+   "id": "E4",
+   "ch": "fix",
+   "text": "Three. Don't shout, somebody help. Point at one person, and give them one task. You, in the red hat, call an ambulance. You, in the blue jacket, find a first aid kit.",
+   "chunks": [
+    "Three.",
+    "Don't shout,",
+    "somebody help.",
+    "Point at one person,",
+    "and give them one task.",
+    "You,",
+    "in the red hat,",
+    "call an ambulance.",
+    "You,",
+    "in the blue jacket,",
+    "find a first aid kit."
+   ],
+   "start": 271.35,
+   "vo_end": 281.8,
+   "end": 282.25,
+   "chunk_t": [
+    271.35,
+    271.68,
+    272.33,
+    272.98,
+    274.29,
+    275.92,
+    276.25,
+    277.55,
+    278.53,
+    278.86,
+    280.17
+   ]
+  },
+  {
+   "id": "E5",
+   "ch": "fix",
+   "text": "Four. When you call, say where you are first. Help can't come if it can't find you.",
+   "chunks": [
+    "Four.",
+    "When you call,",
+    "say where you are first.",
+    "Help can't come if",
+    "it can't find you."
+   ],
+   "start": 282.3,
+   "vo_end": 287.06,
+   "end": 287.51,
+   "chunk_t": [
+    282.3,
+    282.58,
+    283.42,
+    284.82,
+    285.94
+   ]
+  },
+  {
+   "id": "E6",
+   "ch": "fix",
+   "text": "And if you're the one who needs help? Do the same thing. Pick one face in the crowd. Look right at them. And ask them, directly.",
+   "chunks": [
+    "And if you're the",
+    "one who needs help?",
+    "Do the same thing.",
+    "Pick one face in the crowd.",
+    "Look right at them.",
+    "And ask them,",
+    "directly."
+   ],
+   "start": 287.56,
+   "vo_end": 295.36,
+   "end": 295.81,
+   "chunk_t": [
+    287.56,
+    288.76,
+    289.96,
+    291.16,
+    292.96,
+    294.16,
+    295.06
+   ]
+  },
+  {
+   "id": "F1",
+   "ch": "end",
+   "text": "So the next time you see a crowd standing still, remember. They're not heartless. They're waiting. Just like you would.",
+   "chunks": [
+    "So the next time you",
+    "see a crowd standing still,",
+    "remember.",
+    "They're not heartless.",
+    "They're waiting.",
+    "Just like you would."
+   ],
+   "start": 298.46,
+   "vo_end": 305.37,
+   "end": 305.82,
+   "chunk_t": [
+    298.46,
+    300.19,
+    301.92,
+    302.26,
+    303.3,
+    303.99
+   ]
+  },
+  {
+   "id": "F2",
+   "ch": "end",
+   "text": "Be the one who points.",
+   "chunks": [
+    "Be the one who points."
+   ],
+   "start": 305.87,
+   "vo_end": 307.15,
+   "end": 307.6,
+   "chunk_t": [
+    305.87
+   ]
+  },
+  {
+   "id": "F3",
+   "ch": "end",
+   "text": "The one-minute version of this story is on the channel, along with more of Zunu's Brain Bugs. See you in the next one.",
+   "chunks": [
+    "The one-minute version of this",
+    "story is on the channel,",
+    "along with more of Zunu's Brain Bugs.",
+    "See you in the next one."
+   ],
+   "start": 307.65,
+   "vo_end": 314.91,
+   "end": 315.36,
+   "chunk_t": [
+    307.65,
+    309.23,
+    310.81,
+    313.02
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "open",
+   "title": "Intro",
+   "start": 0
+  },
+  {
+   "id": "legend",
+   "title": "The legend of the 38 witnesses",
+   "start": 29.83
+  },
+  {
+   "id": "lab",
+   "title": "The experiments",
+   "start": 88.41
+  },
+  {
+   "id": "why",
+   "title": "Why crowds freeze",
+   "start": 146.56
+  },
+  {
+   "id": "twist",
+   "title": "The plot twist",
+   "start": 203.51
+  },
+  {
+   "id": "fix",
+   "title": "How to break the freeze",
+   "start": 252.74
+  },
+  {
+   "id": "end",
+   "title": "The takeaway",
+   "start": 295.86
+  }
+ ],
+ "end_screen": 316.11,
+ "sfx": [
+  {
+   "t": 29.98,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 88.56,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 146.71,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 203.66,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 252.89,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 296.01,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "chapter card"
+  },
+  {
+   "t": 0.9,
+   "file": "kenney-impact/impactPlank_medium_000.ogg",
+   "vol": 0.7,
+   "why": "man falls"
+  },
+  {
+   "t": 9.75,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.45,
+   "why": "title"
+  },
+  {
+   "t": 45.43,
+   "file": "kenney-impact/impactBell_heavy_000.ogg",
+   "vol": 0.25,
+   "why": "38 headline"
+  },
+  {
+   "t": 59.25,
+   "file": "kenney-interface/error_004.ogg",
+   "vol": 0.35,
+   "why": "exaggerated"
+  },
+  {
+   "t": 75.81,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.5,
+   "why": "FLAWED stamp"
+  },
+  {
+   "t": 101.95,
+   "file": "kenney-interface/question_001.ogg",
+   "vol": 0.4,
+   "why": "seizure voice"
+  },
+  {
+   "t": 113.33,
+   "file": "kenney-interface/confirmation_003.ogg",
+   "vol": 0.4,
+   "why": "85% bar"
+  },
+  {
+   "t": 120.67,
+   "file": "kenney-interface/error_004.ogg",
+   "vol": 0.35,
+   "why": "31% bar"
+  },
+  {
+   "t": 133.31,
+   "file": "kenney-interface/confirmation_003.ogg",
+   "vol": 0.4,
+   "why": "3 in 4"
+  },
+  {
+   "t": 143.53,
+   "file": "kenney-interface/error_004.ogg",
+   "vol": 0.35,
+   "why": "1 in 10"
+  },
+  {
+   "t": 155.33,
+   "file": "rubberduck-water-40/bubble_01.ogg",
+   "vol": 0.45,
+   "why": "force 1"
+  },
+  {
+   "t": 167.98,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "vol": 0.45,
+   "why": "force 2"
+  },
+  {
+   "t": 183.76,
+   "file": "rubberduck-water-40/bubble_03.ogg",
+   "vol": 0.45,
+   "why": "force 3"
+  },
+  {
+   "t": 190.46,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "step 1"
+  },
+  {
+   "t": 192.12,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "step 2"
+  },
+  {
+   "t": 192.94,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "step 3"
+  },
+  {
+   "t": 194.6,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "step 4"
+  },
+  {
+   "t": 196.25,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "step 5"
+  },
+  {
+   "t": 200.47,
+   "file": "kenney-interface/error_004.ogg",
+   "vol": 0.35,
+   "why": "trip"
+  },
+  {
+   "t": 212.37,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.4,
+   "why": "meta-analysis"
+  },
+  {
+   "t": 233.73,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 233.91,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 234.09,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 234.27,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 234.45,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 234.63,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 234.81,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 234.99,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 235.17,
+   "file": "kenney-interface/select_002.ogg",
+   "vol": 0.35,
+   "why": "cctv green"
+  },
+  {
+   "t": 234.7,
+   "file": "kenney-interface/confirmation_003.ogg",
+   "vol": 0.45,
+   "why": "9 in 10"
+  },
+  {
+   "t": 243.86,
+   "file": "kenney-jingles/jingles_PIZZI03.ogg",
+   "vol": 0.35,
+   "why": "only takes one"
+  },
+  {
+   "t": 250.29,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.5,
+   "why": "ice cracks"
+  },
+  {
+   "t": 257.26,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 263.59,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 271.35,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 282.3,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "checklist"
+  },
+  {
+   "t": 265.12,
+   "file": "owlish-home-202/Phone/Phone2.wav",
+   "vol": 0.4,
+   "why": "calling"
+  },
+  {
+   "t": 274.29,
+   "file": "artisticdude-swishes/swish-7.wav",
+   "vol": 0.35,
+   "why": "point"
+  },
+  {
+   "t": 305.87,
+   "file": "kenney-impact/impactBell_heavy_000.ogg",
+   "vol": 0.3,
+   "why": "be the one"
+  },
+  {
+   "t": 315.51,
+   "file": "kenney-jingles/jingles_PIZZI07.ogg",
+   "vol": 0.4,
+   "why": "end screen"
+  }
+ ],
+ "music": [
+  {
+   "file": "music/bgm-decisions.mp3",
+   "from": 0.0,
+   "to": 30.63,
+   "src_offset": 0.0,
+   "vol": 0.1,
+   "fade_out": 2.0
+  },
+  {
+   "file": "music/bgm-heartbreaking.mp3",
+   "from": 29.83,
+   "to": 89.21,
+   "src_offset": 0.0,
+   "vol": 0.09,
+   "fade_in": 2.0,
+   "fade_out": 2.0
+  },
+  {
+   "file": "music/bgm-investigations.mp3",
+   "from": 88.41,
+   "to": 180.41,
+   "src_offset": 0.0,
+   "vol": 0.09,
+   "fade_in": 1.5,
+   "fade_out": 2.5
+  },
+  {
+   "file": "music/bgm-investigations.mp3",
+   "from": 178.41,
+   "to": 204.31,
+   "src_offset": 0.0,
+   "vol": 0.09,
+   "fade_in": 2.5,
+   "fade_out": 2.0
+  },
+  {
+   "file": "music/bgm-carefree.mp3",
+   "from": 203.51,
+   "to": 331.11,
+   "src_offset": 0.0,
+   "vol": 0.1,
+   "fade_in": 2.0,
+   "fade_out": 3.0
+  }
+ ]
+}
