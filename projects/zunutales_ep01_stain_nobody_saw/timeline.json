@@ -1,0 +1,359 @@
+{
+ "title": "The Stain Nobody Saw",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 42.0
+ },
+ "timing_note": "Narration windows are PLANNED at ~2.6 words/sec. After the real voiceover is recorded, replace start/end with measured times and re-render; every scene, caption and SFX cue is keyed to these windows.",
+ "lines": [
+  {
+   "id": "L1",
+   "start": 0.0,
+   "end": 3.0,
+   "scene": "S1",
+   "text": "One drop of coffee... and Zunu's whole day fell apart.",
+   "chunks": [
+    "ONE DROP|of coffee...",
+    "and Zunu's whole day",
+    "FELL APART."
+   ]
+  },
+  {
+   "id": "L2",
+   "start": 3.0,
+   "end": 6.4,
+   "scene": "S2",
+   "text": "White shirt. Big meeting. A brown stain, dead center.",
+   "chunks": [
+    "WHITE shirt.",
+    "BIG meeting.",
+    "A brown stain,",
+    "DEAD CENTER."
+   ]
+  },
+  {
+   "id": "L3",
+   "start": 6.4,
+   "end": 9.4,
+   "scene": "S3",
+   "text": "On the train, he was sure everyone was staring.",
+   "chunks": [
+    "On the train,",
+    "he was SURE",
+    "everyone was STARING."
+   ]
+  },
+  {
+   "id": "L4",
+   "start": 9.4,
+   "end": 14.2,
+   "scene": "S4",
+   "text": "So he hid it. Behind his folder. Then his hand. Then... his whole arm.",
+   "chunks": [
+    "So he HID it.",
+    "Behind his FOLDER.",
+    "Then his HAND.",
+    "Then... his WHOLE ARM."
+   ]
+  },
+  {
+   "id": "L5",
+   "start": 14.2,
+   "end": 19.6,
+   "scene": "S5",
+   "text": "In the meeting, he didn't say a word. His best idea stayed trapped in his head.",
+   "chunks": [
+    "In the meeting,",
+    "he didn't say A WORD.",
+    "His BEST IDEA",
+    "stayed TRAPPED",
+    "in his head."
+   ]
+  },
+  {
+   "id": "L6",
+   "start": 19.6,
+   "end": 23.4,
+   "scene": "S6",
+   "text": "That night, he finally asked a coworker, \"Did you see my shirt?\"",
+   "chunks": [
+    "That night,",
+    "he finally asked a coworker:",
+    "\"Did you see MY SHIRT?\""
+   ]
+  },
+  {
+   "id": "L7",
+   "start": 23.4,
+   "end": 26.0,
+   "scene": "S7",
+   "text": "She blinked. \"What shirt?\"",
+   "chunks": [
+    "She blinked.",
+    "\"WHAT shirt?\""
+   ]
+  },
+  {
+   "id": "L8",
+   "start": 26.0,
+   "end": 31.4,
+   "scene": "S8",
+   "text": "Psychologists call it the spotlight effect. We feel watched far more than we really are.",
+   "chunks": [
+    "Psychologists call it",
+    "the SPOTLIGHT EFFECT.",
+    "We FEEL watched",
+    "far more than",
+    "we REALLY are."
+   ]
+  },
+  {
+   "id": "L9",
+   "start": 31.4,
+   "end": 36.4,
+   "scene": "S9",
+   "text": "But look closer. She's hiding a stain too. So is he. So is everyone.",
+   "chunks": [
+    "But LOOK CLOSER.",
+    "She's hiding a stain TOO.",
+    "So is HE.",
+    "So is EVERYONE."
+   ]
+  },
+  {
+   "id": "L10",
+   "start": 36.4,
+   "end": 41.0,
+   "scene": "S10",
+   "text": "We're all too busy hiding our own stain... to ever notice yours.",
+   "chunks": [
+    "We're all too busy",
+    "hiding our OWN stain...",
+    "to ever notice",
+    "YOURS."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S1",
+   "start": 0.0,
+   "end": 3.0
+  },
+  {
+   "id": "S2",
+   "start": 3.0,
+   "end": 6.4
+  },
+  {
+   "id": "S3",
+   "start": 6.4,
+   "end": 9.4
+  },
+  {
+   "id": "S4",
+   "start": 9.4,
+   "end": 14.2
+  },
+  {
+   "id": "S5",
+   "start": 14.2,
+   "end": 19.6
+  },
+  {
+   "id": "S6",
+   "start": 19.6,
+   "end": 23.4
+  },
+  {
+   "id": "S7",
+   "start": 23.4,
+   "end": 26.0
+  },
+  {
+   "id": "S8",
+   "start": 26.0,
+   "end": 31.4
+  },
+  {
+   "id": "S9",
+   "start": 31.4,
+   "end": 36.4
+  },
+  {
+   "id": "S10",
+   "start": 36.4,
+   "end": 42.0
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.15,
+   "file": "kenney-interface/drop_002.ogg",
+   "vol": 0.9,
+   "why": "drip leaves cup lip"
+  },
+  {
+   "t": 1.05,
+   "file": "rubberduck-water-40/slime_03.ogg",
+   "vol": 1.0,
+   "why": "SPLAT on shirt"
+  },
+  {
+   "t": 1.15,
+   "file": "rubberduck-general-100-2/sfx100v2_switch_01.ogg",
+   "vol": 1.0,
+   "why": "spotlight slams on"
+  },
+  {
+   "t": 3.0,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.6,
+   "why": "cut to label shot"
+  },
+  {
+   "t": 3.35,
+   "file": "rubberduck-water-40/bubble_01.ogg",
+   "vol": 0.6,
+   "why": "WHITE SHIRT tag pops"
+  },
+  {
+   "t": 4.2,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "vol": 0.6,
+   "why": "9:00 clock tag pops"
+  },
+  {
+   "t": 5.55,
+   "file": "kenney-rpg/bookFlip1.ogg",
+   "vol": 0.7,
+   "why": "red marker circles stain"
+  },
+  {
+   "t": 6.4,
+   "file": "artisticdude-swishes/swish-7.wav",
+   "vol": 0.6,
+   "why": "cut to train"
+  },
+  {
+   "t": 6.4,
+   "file": "rubberduck-general-100-2/sfx100v2_loop_machine_01.ogg",
+   "vol": 0.22,
+   "why": "train rumble bed",
+   "dur": 7.8
+  },
+  {
+   "t": 8.1,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.8,
+   "why": "all heads snap toward Zunu"
+  },
+  {
+   "t": 8.6,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.6,
+   "why": "wall eyes open"
+  },
+  {
+   "t": 9.95,
+   "file": "kenney-rpg/cloth1.ogg",
+   "vol": 0.8,
+   "why": "folder slaps over chest"
+  },
+  {
+   "t": 11.2,
+   "file": "kenney-rpg/cloth3.ogg",
+   "vol": 0.8,
+   "why": "hand covers"
+  },
+  {
+   "t": 12.75,
+   "file": "bart-squeak-toys/squeak toy/squeak toy - squeak2.wav",
+   "vol": 0.5,
+   "why": "arm contortion squeak"
+  },
+  {
+   "t": 14.2,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.6,
+   "why": "cut to meeting"
+  },
+  {
+   "t": 17.4,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "vol": 0.5,
+   "why": "idea bulb lights inside jar"
+  },
+  {
+   "t": 19.0,
+   "file": "rubberduck-general-100-2/sfx100v2_switch_01.ogg",
+   "vol": 0.6,
+   "why": "bulb goes dark"
+  },
+  {
+   "t": 19.6,
+   "file": "artisticdude-swishes/swish-7.wav",
+   "vol": 0.5,
+   "why": "cut to night street"
+  },
+  {
+   "t": 24.75,
+   "file": "record-scratch/160909__raccoonanimator__scratch-speed.wav",
+   "vol": 0.7,
+   "why": "'What shirt?' record scratch"
+  },
+  {
+   "t": 26.0,
+   "file": "kenney-jingles/jingles_PIZZI03.ogg",
+   "vol": 0.6,
+   "why": "concept card reveal"
+  },
+  {
+   "t": 31.4,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.6,
+   "why": "pull back / look closer"
+  },
+  {
+   "t": 32.4,
+   "file": "kenney-rpg/cloth3.ogg",
+   "vol": 0.7,
+   "why": "Mira's scarf slips, ketchup stain"
+  },
+  {
+   "t": 33.9,
+   "file": "rubberduck-water-40/bubble_01.ogg",
+   "vol": 0.5,
+   "why": "passerby reveal"
+  },
+  {
+   "t": 35.35,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.7,
+   "why": "crowd spotlights all click on"
+  }
+ ],
+ "music": [
+  {
+   "file": "music/bgm-investigations.mp3",
+   "from": 0.0,
+   "to": 26.4,
+   "src_offset": 0.0,
+   "vol": 0.2,
+   "fade_out": 1.2,
+   "why": "curious, paranoid comic-mystery under the problem half"
+  },
+  {
+   "file": "music/bgm-morning.mp3",
+   "from": 25.8,
+   "to": 42.0,
+   "src_offset": 0.0,
+   "vol": 0.22,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "why": "warm relief once the truth lands"
+  }
+ ]
+}
