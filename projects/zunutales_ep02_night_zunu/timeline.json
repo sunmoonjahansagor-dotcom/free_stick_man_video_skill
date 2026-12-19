@@ -1,0 +1,425 @@
+{
+ "title": "Night-You vs Morning-You",
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 52.9
+ },
+ "timing_note": "Timed to recorded Kokoro narration build/vo_kokoro.wav",
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Two forty-seven A.M. Zunu starts work at eight. So why is he still awake?",
+   "chunks": [
+    "2:47 A.M.",
+    "Zunu starts work at EIGHT.",
+    "So why is he",
+    "STILL AWAKE?"
+   ],
+   "start": 0.05,
+   "vo_end": 5.06,
+   "end": 5.36
+  },
+  {
+   "id": "L2",
+   "text": "Because Night-Zunu knows a secret.",
+   "chunks": [
+    "Because NIGHT-ZUNU",
+    "knows a SECRET."
+   ],
+   "start": 5.36,
+   "vo_end": 7.23,
+   "end": 7.47
+  },
+  {
+   "id": "L3",
+   "text": "The day belonged to his boss. The evening, to chores. But midnight... midnight is his.",
+   "chunks": [
+    "The day belonged",
+    "to his BOSS.",
+    "The evening, to CHORES.",
+    "But midnight...",
+    "midnight is HIS."
+   ],
+   "start": 7.47,
+   "vo_end": 12.67,
+   "end": 13.03
+  },
+  {
+   "id": "L4",
+   "text": "So he steals it. One more video. One more scroll. One more episode.",
+   "chunks": [
+    "So he STEALS it.",
+    "One more VIDEO.",
+    "One more SCROLL.",
+    "One more EPISODE."
+   ],
+   "start": 13.03,
+   "vo_end": 17.46,
+   "end": 17.81
+  },
+  {
+   "id": "L5",
+   "text": "And Morning-Zunu pays the bill. Coffee. Yawns. A brain made of fog.",
+   "chunks": [
+    "And MORNING-ZUNU",
+    "pays the BILL.",
+    "Coffee. Yawns.",
+    "A brain made of FOG."
+   ],
+   "start": 17.81,
+   "vo_end": 22.22,
+   "end": 22.52
+  },
+  {
+   "id": "L6",
+   "text": "Which makes the day feel even less like his... so that night, he steals even more.",
+   "chunks": [
+    "Which makes the day",
+    "feel even LESS like his...",
+    "so that night,",
+    "he steals EVEN MORE."
+   ],
+   "start": 22.52,
+   "vo_end": 27.43,
+   "end": 27.88
+  },
+  {
+   "id": "L7",
+   "text": "Researchers call it bedtime procrastination. Often, it's not laziness. It's a hunger for time that feels like yours.",
+   "chunks": [
+    "Researchers call it",
+    "BEDTIME PROCRASTINATION.",
+    "Often, it's NOT laziness.",
+    "It's a HUNGER for time",
+    "that feels like YOURS."
+   ],
+   "start": 27.88,
+   "vo_end": 35.79,
+   "end": 36.19
+  },
+  {
+   "id": "L8",
+   "text": "So Zunu tried something strange. One hour, every evening, that belonged to no one but him.",
+   "chunks": [
+    "So Zunu tried",
+    "something STRANGE.",
+    "ONE HOUR, every evening,",
+    "that belonged to no one",
+    "but HIM."
+   ],
+   "start": 36.19,
+   "vo_end": 41.89,
+   "end": 42.3
+  },
+  {
+   "id": "L9",
+   "text": "That night, Night-Zunu came to steal... and found nothing missing.",
+   "chunks": [
+    "That night, Night-Zunu",
+    "came to STEAL...",
+    "and found NOTHING missing."
+   ],
+   "start": 42.3,
+   "vo_end": 45.65,
+   "end": 46.1
+  },
+  {
+   "id": "L10",
+   "text": "Maybe you're not addicted to staying up. Maybe you're just starving for time of your own.",
+   "chunks": [
+    "Maybe you're not addicted",
+    "to staying up.",
+    "Maybe you're just STARVING",
+    "for time of YOUR OWN."
+   ],
+   "start": 46.1,
+   "vo_end": 50.66,
+   "end": 51.16
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S1",
+   "start": 0.0,
+   "end": 5.26
+  },
+  {
+   "id": "S2",
+   "start": 5.26,
+   "end": 7.37
+  },
+  {
+   "id": "S3",
+   "start": 7.37,
+   "end": 12.93
+  },
+  {
+   "id": "S4",
+   "start": 12.93,
+   "end": 17.71
+  },
+  {
+   "id": "S5",
+   "start": 17.71,
+   "end": 22.42
+  },
+  {
+   "id": "S6",
+   "start": 22.42,
+   "end": 27.78
+  },
+  {
+   "id": "S7",
+   "start": 27.78,
+   "end": 36.09
+  },
+  {
+   "id": "S8",
+   "start": 36.09,
+   "end": 42.2
+  },
+  {
+   "id": "S9",
+   "start": 42.2,
+   "end": 46.0
+  },
+  {
+   "id": "S10",
+   "start": 46.0,
+   "end": 52.9
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.05,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "clock tick"
+  },
+  {
+   "t": 1.05,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "clock tick"
+  },
+  {
+   "t": 2.05,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "clock tick"
+  },
+  {
+   "t": 3.05,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "clock tick"
+  },
+  {
+   "t": 4.05,
+   "file": "kenney-interface/tick_001.ogg",
+   "vol": 0.5,
+   "why": "clock tick"
+  },
+  {
+   "t": 5.26,
+   "file": "artisticdude-swishes/swish-7.wav",
+   "vol": 0.5,
+   "why": "cut to Night-Zunu close-up"
+  },
+  {
+   "t": 7.37,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.5,
+   "why": "cut to pie clock"
+  },
+  {
+   "t": 7.87,
+   "file": "rubberduck-water-40/bubble_01.ogg",
+   "vol": 0.6,
+   "why": "BOSS wedge"
+  },
+  {
+   "t": 9.47,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "vol": 0.6,
+   "why": "CHORES wedge"
+  },
+  {
+   "t": 11.62,
+   "file": "kenney-jingles/jingles_PIZZI03.ogg",
+   "vol": 0.5,
+   "why": "tiny MIDNIGHT wedge glows"
+  },
+  {
+   "t": 12.93,
+   "file": "kenney-rpg/cloth1.ogg",
+   "vol": 0.7,
+   "why": "thief mask on"
+  },
+  {
+   "t": 14.28,
+   "file": "kenney-rpg/handleCoins.ogg",
+   "vol": 0.7,
+   "why": "steals another hour"
+  },
+  {
+   "t": 15.38,
+   "file": "kenney-rpg/handleCoins.ogg",
+   "vol": 0.7,
+   "why": "steals another hour"
+  },
+  {
+   "t": 16.53,
+   "file": "kenney-rpg/handleCoins.ogg",
+   "vol": 0.7,
+   "why": "steals another hour"
+  },
+  {
+   "t": 17.71,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.5,
+   "why": "cut to morning"
+  },
+  {
+   "t": 18.71,
+   "file": "owlish-home-202/Money/Money_01.wav",
+   "vol": 0.6,
+   "why": "bill / receipt prints"
+  },
+  {
+   "t": 19.61,
+   "file": "owlish-home-202/Drink/Drink_01.wav",
+   "vol": 0.7,
+   "why": "coffee sip"
+  },
+  {
+   "t": 21.01,
+   "file": "kenney-impact/impactGeneric_light_002.ogg",
+   "vol": 0.5,
+   "why": "fog rolls over head"
+  },
+  {
+   "t": 22.42,
+   "file": "artisticdude-swishes/swish-7.wav",
+   "vol": 0.5,
+   "why": "cut to cycle"
+  },
+  {
+   "t": 25.42,
+   "file": "kenney-interface/tick_002.ogg",
+   "vol": 0.6,
+   "why": "cycle speeds up"
+  },
+  {
+   "t": 25.82,
+   "file": "kenney-interface/tick_002.ogg",
+   "vol": 0.6,
+   "why": "cycle speeds up"
+  },
+  {
+   "t": 26.17,
+   "file": "kenney-interface/tick_002.ogg",
+   "vol": 0.6,
+   "why": "cycle speeds up"
+  },
+  {
+   "t": 26.47,
+   "file": "kenney-interface/tick_002.ogg",
+   "vol": 0.6,
+   "why": "cycle speeds up"
+  },
+  {
+   "t": 26.72,
+   "file": "kenney-interface/tick_002.ogg",
+   "vol": 0.6,
+   "why": "cycle speeds up"
+  },
+  {
+   "t": 26.92,
+   "file": "kenney-interface/tick_002.ogg",
+   "vol": 0.6,
+   "why": "cycle speeds up"
+  },
+  {
+   "t": 27.12,
+   "file": "kenney-interface/tick_002.ogg",
+   "vol": 0.6,
+   "why": "cycle speeds up"
+  },
+  {
+   "t": 27.78,
+   "file": "kenney-jingles/jingles_PIZZI03.ogg",
+   "vol": 0.5,
+   "why": "concept card"
+  },
+  {
+   "t": 31.18,
+   "file": "kenney-rpg/bookFlip1.ogg",
+   "vol": 0.7,
+   "why": "LAZY crossed out"
+  },
+  {
+   "t": 36.09,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.5,
+   "why": "cut to evening"
+  },
+  {
+   "t": 38.59,
+   "file": "rubberduck-general-100-2/sfx100v2_switch_01.ogg",
+   "vol": 0.7,
+   "why": "lamp on: Zunu hour"
+  },
+  {
+   "t": 38.79,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "vol": 0.5,
+   "why": "gold wedge appears"
+  },
+  {
+   "t": 42.2,
+   "file": "artisticdude-swishes/swish-7.wav",
+   "vol": 0.5,
+   "why": "cut to night"
+  },
+  {
+   "t": 42.8,
+   "file": "kenney-rpg/cloth1.ogg",
+   "vol": 0.6,
+   "why": "thief sneaks to clock"
+  },
+  {
+   "t": 44.5,
+   "file": "kenney-jingles/jingles_PIZZI07.ogg",
+   "vol": 0.6,
+   "why": "nothing to steal"
+  },
+  {
+   "t": 46.0,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "vol": 0.4,
+   "why": "cut to both asleep"
+  }
+ ],
+ "music": [
+  {
+   "file": "music/bgm-sneaky-adventure.mp3",
+   "from": 0.0,
+   "to": 28.28,
+   "src_offset": 0.0,
+   "vol": 0.17,
+   "fade_out": 1.2
+  },
+  {
+   "file": "music/bgm-easy-lemon.mp3",
+   "from": 27.58,
+   "to": 52.9,
+   "src_offset": 0.0,
+   "vol": 0.19,
+   "fade_in": 1.5,
+   "fade_out": 1.8
+  }
+ ]
+}
