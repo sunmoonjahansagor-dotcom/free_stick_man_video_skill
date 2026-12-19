@@ -4,10 +4,11 @@
 
 | File | What it is |
 |---|---|
-| `ZunuTales_StainNobodySaw_DRAFT_noVO.mp4` | Rendered 9:16 Short: 1080×1920, 30 fps, 42 s. Animation, burned-in captions, music and timed SFX. **No voiceover yet** (see Phase 5). |
+| `ZunuTales_StainNobodySaw_FINAL.mp4` | **Finished 9:16 Short**: 1080×1920, 30 fps, 41.5 s. Narration, burned-in captions, music and timed SFX, mastered to −14.7 LUFS / −1.9 dBTP. |
+| `ZunuTales_StainNobodySaw_narration_stem.wav` | The narration track alone (for re-mixes or a replacement voice) |
 | `ZunuTales_StainNobodySaw_cover_1080x1920.png` | Shorts cover / thumbnail |
 | `render.py` | Stickman renderer (pure code: PIL + FFmpeg). Includes the Zunu character rig. |
-| `mix.py` | Audio mixer: music + SFX now. Add `--vo voice.wav` to duck the music under narration and master to −14 LUFS. |
+| `mix.py` | Audio mixer: VO + ducked music + SFX, two-pass loudness to −14 LUFS with a −1.5 dBTP-safe limiter |
 | `timeline.json` | Single source of truth: narration windows, caption chunks, scene times, every SFX cue, music cues |
 | `audio/` | Licensed music and SFX actually used, with license evidence, hashes and `CREDITS.md` |
 | `fonts/` | Poppins and Caveat (SIL OFL), with license files |
@@ -101,7 +102,7 @@ Viral scores are **estimates**, a professional judgement rather than a predictio
 
 ---
 
-## PHASE 4 — Final script: "The Stain Nobody Saw" (~42 s, 9:16)
+## PHASE 4 — Final script: "The Stain Nobody Saw" (41.5 s as recorded, 9:16)
 
 | Time | Beat | Narration |
 |---|---|---|
@@ -123,33 +124,30 @@ About 115 words at ~2.7 words/second. Every line either moves the story forward 
 
 ## PHASE 5 — Voiceover
 
-**Status: not yet generated.**
-- **ElevenLabs:** the connected workspace is **out of credits**, so the call was refused and nothing was charged. Top up credits here: https://elevenlabs.io/app/subscription
-- **vidIQ voiceover:** available but paid (≤28 credits per 1,000 characters; this script is ~600 characters, so ≤28 credits). Not used without your approval.
-- **Free offline voice (Kokoro, open-source):** the download was blocked by this session's safety check, so it needs your permission.
+**Status: ✅ recorded and mixed into the final video.**
+- **Engine:** Kokoro-82M, an open-source neural TTS (Apache-2.0 licence, commercial use allowed), run offline in this session. ElevenLabs had no credits left; vidIQ voiceover was not used, so no credits were spent.
+- **Narrator:** Kokoro voice `am_michael`, a warm American male, at 1.1× speed.
+- **Mira's line "What shirt?":** a second voice, `af_heart`, so the twist lands as a real other person speaking.
+- **Recording method:** each line was recorded separately and silence-trimmed, then placed with deliberate pauses: short between setup lines, 0.5 s of air before the concept card, and a beat between "She blinked." and "What shirt?". The whole cut (scenes, captions, SFX, music) was then **re-timed to the measured audio** (`timeline.json` holds each line's real start/end).
+- **Mix:** music is sidechain-ducked under the voice; the voice is high-passed at 80 Hz.
 
-**Chosen voice:** ElevenLabs *"Jesse – Warm, Grounded Storyteller"* (voice ID `h2xIjZ55vV0VPubOhQSe`): warm, calm, reflective, with a little edge when the twist lands. Model: `eleven_v4`, which supports the inline emotion tags below.
-
-**Ready-to-paste performance script:**
+**Script as performed:**
 ```
-[curious] One drop of coffee... and Zunu's whole day fell apart.
+One drop of coffee... and Zunu's whole day fell apart.
 White shirt. Big meeting. A brown stain, dead center.
-[tense] On the train, he was sure everyone was staring.
+On the train, he was sure everyone was staring.
 So he hid it. Behind his folder. Then his hand. Then... his whole arm.
 In the meeting, he didn't say a word. His best idea stayed trapped in his head.
-That night, he finally asked a coworker, [nervous] "Did you see my shirt?"
-She blinked. [confused] "What shirt?"
-[thoughtful] Psychologists call it the spotlight effect. We feel watched far more than we really are.
+That night, he finally asked a coworker, "Did you see my shirt?"
+She blinked.  [Mira:] "What shirt?"
+Psychologists call it the spotlight effect. We feel watched far more than we really are.
 But look closer. She's hiding a stain too. So is he. So is everyone.
-[softly] We're all too busy hiding our own stain... to ever notice yours.
+We're all too busy hiding our own stain... to ever notice yours.
 ```
-**Direction notes:** hook line, quick and intrigued, with a real pause after "coffee…". Lines 2–4: tension rising and the pace quickening; "his whole arm" lands deadpan, for the laugh. Line 5: deflated. "What shirt?" is light, genuinely puzzled, then silence (the record scratch fills it). Line 8 is calm, the teacher voice. Last line: slower, warmer, almost a whisper on "yours."
 
-**Finishing it, once the audio exists:**
-```
-python3 mix.py build/silent.mp4 ZunuTales_StainNobodySaw_FINAL.mp4 --vo voice.wav
-```
-If the real read runs faster or slower than planned, update each line's `start`/`end` in `timeline.json` and run `python3 render.py video build/silent.mp4` (~90 s) before mixing. Captions, scenes and SFX all follow those windows automatically.
+**Optional upgrade:** a human-quality expressive read, for example ElevenLabs "Jesse – Warm, Grounded Storyteller" (`h2xIjZ55vV0VPubOhQSe`, model `eleven_v4`) once credits are topped up. Use these emotion tags: `[curious]` on the hook, `[tense]` on the train line, `[nervous]` on "Did you see my shirt?", `[confused]` on "What shirt?", `[thoughtful]` on the definition, `[softly]` on the last line. To swap the voice in: record each line, update the line starts in `timeline.json`, run `python3 render.py video build/silent.mp4`, then `python3 mix.py build/silent.mp4 OUT.mp4 --vo new_voice.wav`.
+
+**Disclosure note:** the narration is synthetic. For a clearly animated story, YouTube's altered/synthetic-content label is generally aimed at realistic depictions; check the current Creator Studio prompt at upload time.
 
 ---
 
@@ -164,18 +162,18 @@ If the real read runs faster or slower than planned, update each line's `start`/
 
 | Scene | Time | Narration | Picture & acting | Camera | Props / FX | Transition | SFX | Music |
 |---|---|---|---|---|---|---|---|---|
-| S1 Hook | 0.0–3.0 | "One drop… fell apart." | Zunu (huge, chest-centred) holds the Z-cup; it tips; one drop falls (0.15→1.05 s) and **SPLATS**; face goes neutral→shock; arms fly out; sweat drop | Slow push 1.0→1.25 plus impact shake at the splat | Splash droplets; **spotlight slams on** with vignette | Hard cut + swish | drip 0.15, splat 1.05, light switch 1.15 | "Investigations" starts |
-| S2 Setup | 3.0–6.4 | "White shirt… dead center." | Worried Zunu, fidgeting arms | Gentle push-in | Tags pop: **WHITE SHIRT** (3.3), clock **MEETING 9:00** (4.2); red marker circles the stain, then "dead center" scribble (5.5–6.1) | Swish | pops 3.35/4.2, marker 5.55 | — |
-| S3 Train | 6.4–9.4 | "…everyone was staring." | Zunu holds the strap; 4 passengers; at 8.1 **all heads snap** to him, eyes go wide | Train sway + push | Spotlight on Zunu; **giant eyes open on the windows and walls** (8.6); scene darkens | Cut | train rumble bed, impacts 8.1/8.6 | — |
-| S4 Hide it | 9.4–14.2 | "Folder… hand… whole arm." | Three escalating covers: blue REPORT folder (9.95), hand (11.2), arm wrapped around the torso (12.75); mouth goes wobbly | Push 1.15→1.35 | Counter tags FOLDER / HAND / **ARM?!** (active one in orange) | Swish | cloth ×2, squeak | — |
-| S5 Meeting | 14.2–19.6 | "…didn't say a word… trapped in his head." | Boss points at an "IDEAS?" board; Zunu hunched, arm still over the stain | Slow push toward the thought | Thought bubble → **lightbulb idea inside a sealed jar**; it lights (17.4), knocks on the glass, goes dark (19.0) | Swish | bulb pop, switch-off | — |
-| S6 Night | 19.6–23.4 | "…'Did you see my shirt?'" | Zunu walks into a streetlamp pool to Mira; nervous | Slight push | Speech bubble | Cut | — | — |
-| S7 Twist 1 | 23.4–26.0 | "She blinked. 'What shirt?'" | Mira blinks twice (on "blinked"); bubble "What shirt?" at 24.7; Zunu's jaw drops; orange "?" pops | Push in 1.3→1.45 | — | Card-pop | **record scratch 24.75** | "Investigations" fades out |
-| S8 Name it | 26.0–31.4 | "Spotlight effect… far more than we really are." | Split card: **HOW IT FEELS** (spotlight + 8 orbiting eyes) vs **REALITY** (one small eye, blinking away) | Static plus slight push | Title type in two weights | Jingle hit | pizzicato 26.0 | "Morning" fades in (warm turn) |
-| S9 Twist 2 | 31.4–36.4 | "Look closer… So is everyone." | Close on Mira: teal scarf **slips → ketchup stain** (32.4); pan to a passerby hiding a green stain ("!"); at "everyone", pull back to a **crowd, each person under their own spotlight, each covering a stain** | Zoom 1.35→1.7, pan right, then fast pull back to 0.95 | Personal spotlights | Swish | cloth 32.4, pop 33.9, impact 35.35 | — |
-| S10 Payoff | 36.4–42.0 | "We're all too busy… yours." | Spotlights fade one by one; the crowd relaxes and smiles; the sky warms night→sunrise; **Zunu lowers his arm, shows the stain, smiles** | Slow drift | End card "ZunuTales / tiny stories, big truths" at 41.0 | End card → loops to the cup | — | "Morning" resolves, fades |
+| S1 Hook | 0.0–3.4 | "One drop… fell apart." | Zunu (huge, chest-centred) holds the Z-cup; it tips; one drop falls (0.15→1.05 s) and **SPLATS**; face goes neutral→shock; arms fly out; sweat drop | Slow push 1.0→1.25 plus impact shake at the splat | Splash droplets; **spotlight slams on** with vignette | Hard cut + swish | drip 0.15, splat 1.05, light switch 1.15 | "Investigations" starts |
+| S2 Setup | 3.4–7.0 | "White shirt… dead center." | Worried Zunu, fidgeting arms | Gentle push-in | Tags pop: **WHITE SHIRT** (3.3), clock **MEETING 9:00** (4.2); red marker circles the stain, then "dead center" scribble (5.5–6.1) | Swish | pops 3.35/4.2, marker 5.55 | — |
+| S3 Train | 7.0–9.55 | "…everyone was staring." | Zunu holds the strap; 4 passengers; at 8.1 **all heads snap** to him, eyes go wide | Train sway + push | Spotlight on Zunu; **giant eyes open on the windows and walls** (8.6); scene darkens | Cut | train rumble bed, impacts 8.1/8.6 | — |
+| S4 Hide it | 9.55–13.8 | "Folder… hand… whole arm." | Three escalating covers: blue REPORT folder (9.95), hand (11.2), arm wrapped around the torso (12.75); mouth goes wobbly | Push 1.15→1.35 | Counter tags FOLDER / HAND / **ARM?!** (active one in orange) | Swish | cloth ×2, squeak | — |
+| S5 Meeting | 13.8–18.8 | "…didn't say a word… trapped in his head." | Boss points at an "IDEAS?" board; Zunu hunched, arm still over the stain | Slow push toward the thought | Thought bubble → **lightbulb idea inside a sealed jar**; it lights (17.4), knocks on the glass, goes dark (19.0) | Swish | bulb pop, switch-off | — |
+| S6 Night | 18.8–22.35 | "…'Did you see my shirt?'" | Zunu walks into a streetlamp pool to Mira; nervous | Slight push | Speech bubble | Cut | — | — |
+| S7 Twist 1 | 22.35–24.75 | "She blinked. 'What shirt?'" | Mira blinks twice (on "blinked"); bubble "What shirt?" at 24.7; Zunu's jaw drops; orange "?" pops | Push in 1.3→1.45 | — | Card-pop | **record scratch 24.75** | "Investigations" fades out |
+| S8 Name it | 24.75–30.4 | "Spotlight effect… far more than we really are." | Split card: **HOW IT FEELS** (spotlight + 8 orbiting eyes) vs **REALITY** (one small eye, blinking away) | Static plus slight push | Title type in two weights | Jingle hit | pizzicato 26.0 | "Morning" fades in (warm turn) |
+| S9 Twist 2 | 30.4–35.0 | "Look closer… So is everyone." | Close on Mira: teal scarf **slips → ketchup stain** (32.4); pan to a passerby hiding a green stain ("!"); at "everyone", pull back to a **crowd, each person under their own spotlight, each covering a stain** | Zoom 1.35→1.7, pan right, then fast pull back to 0.95 | Personal spotlights | Swish | cloth 32.4, pop 33.9, impact 35.35 | — |
+| S10 Payoff | 35.0–41.5 | "We're all too busy… yours." | Spotlights fade one by one; the crowd relaxes and smiles; the sky warms night→sunrise; **Zunu lowers his arm, shows the stain, smiles** | Slow drift | End card "ZunuTales / tiny stories, big truths" at 41.0 | End card → loops to the cup | — | "Morning" resolves, fades |
 
-**Pacing check:** no unchanged picture holds longer than ~2.5 s. Every scene starts on a new location, state or prop.
+**Final timings follow the recorded voice.** The per-event cue times inside each row are from the planned cut; exact cue times are in `timeline.json → sfx`. **Pacing check:** no unchanged picture holds longer than ~2.5 s. Every scene starts on a new location, state or prop.
 
 ---
 
@@ -183,11 +181,11 @@ If the real read runs faster or slower than planned, update each line's `start`/
 
 | Element | Choice | Why | License |
 |---|---|---|---|
-| Music A (0–26.4 s) | *Investigations* — Kevin MacLeod | Sneaky, comic-mystery tension that fits paranoid escalation without darkness | CC BY 4.0 (attribution required) |
-| Music B (25.8–42 s) | *Morning* — Kevin MacLeod | Warm, hopeful relief for the reveal and the moral; crossfades in on the concept card | CC BY 4.0 (attribution required) |
+| Music A (0–25.1 s) | *Investigations* — Kevin MacLeod | Sneaky, comic-mystery tension that fits paranoid escalation without darkness | CC BY 4.0 (attribution required) |
+| Music B (24.5–41.5 s) | *Morning* — Kevin MacLeod | Warm, hopeful relief for the reveal and the moral; crossfades in on the concept card | CC BY 4.0 (attribution required) |
 | SFX | Drip, splat, light switch, swishes, pops, cloth, squeak, train rumble, impacts, pizzicato hit | Each one is tied to an on-screen action (full cue list with reasons in `timeline.json → sfx`) | CC0, except the record scratch: **CC BY 3.0 (attribution required)** |
 
-**Mix spec (in `mix.py`):** music at −14 dB relative under SFX, sidechain-ducked under the voice, VO high-pass at 80 Hz, master `loudnorm` to −14 LUFS / −1.5 dBTP. The current no-VO draft measures **−17.4 LUFS integrated**, because single-pass loudnorm on music alone runs quiet. With the VO it will sit near target; re-measure after the final mix.
+**Mix spec (in `mix.py`):** music at −14 dB relative under SFX, sidechain-ducked under the voice, VO high-pass at 80 Hz, master `loudnorm` to −14 LUFS / −1.5 dBTP. Final master measured with EBU R128: **−14.7 LUFS integrated, −1.9 dBTP true peak** (two-pass loudnorm + limiter).
 
 Full rights evidence is in `audio/audio-selection.json`, `audio/evidence/` and `audio/licenses/`.
 
@@ -199,6 +197,7 @@ http://creativecommons.org/licenses/by/4.0/
 Edited/trimmed and synchronized to video.
 SFX: "Scratch Speed" — Racche (formerly Raccoonanimator), opengameart.org/content/scratch-speed, CC BY 3.0 (creativecommons.org/licenses/by/3.0/)
 Other sound effects: CC0 (Kenney, rubberduck, artisticdude).
+Narration voice: Kokoro-82M TTS (Apache-2.0).
 ```
 
 ---
@@ -256,12 +255,13 @@ ZunuTales — tiny stories, big truths. New Zunu tale every week.
 |---|---|---|
 | Opening stops the scroll? | ✅ Physical event in frame 1 (cup tipping), splat at 1.05 s, spotlight slam at 1.15 s | — |
 | Curiosity maintained? | ✅ Question at 0 s → escalation every ~1.5 s → answer at 24.7 s → second twist at 34–35 s | Crowd reveal **retimed** to land exactly on "So is EVERYONE" (it appeared one line early) |
-| Narration natural? | ⏳ Script read-tested for rhythm; **actual VO pending** | Performance tags and direction notes added |
-| Scenes synced to narration? | ✅ Against the planned timing (captions are chunked to the same windows) | **"What shirt?" bubble was showing during "She blinked"**: moved to 24.7 s, with the record scratch moved to match |
+| Narration natural? | ✅ Recorded line by line with designed pauses; second voice for Mira | Spoke at 1.1× so the hook fits ~3.3 s |
+| Scenes synced to narration? | ✅ Re-timed to the measured VO. Gag beats moved onto their words: FOLDER/HAND/ARM, the bulb lighting on "best idea", blinks on "blinked", the scarf slip on "hiding a stain", the crowd on "everyone", the "How it feels"/"Reality" labels. Captions are timed to the spoken part of each line (they lagged in long lines before this fix) | **"What shirt?" bubble was showing during "She blinked"**: moved to 24.7 s, with the record scratch moved to match |
 | Unnecessary scenes? | ✅ None; every scene maps to one narration beat | — |
 | Ending satisfying? | ✅ Spoken moral + visual resolution (arm lowers, smile) + end card that loops to the cup | — |
 | Visual consistency? | ✅ One rig for all characters; Zunu's curl, scarf and tie locked | — |
 | Captions readable / safe zone? | ✅ Captions sit at y≈1450–1550 with a heavy outline; punch words in orange | **Captions moved down** from y≈1330: they had covered the stain, the story's key object |
 | Staging errors? | ✅ | Cup **floated over Zunu's head** → now held in his hand; "whole arm" gag read as a black blob → redrawn as a palm plus wrapped arm; missing train strap added; S7 reframed so both characters stay in shot; earlier characters hidden in the crowd shot |
-| Technical | ✅ H.264 1080×1920 30 fps, AAC 48 kHz, exactly 42.0 s; stray chapter/data tracks stripped | — |
-| Pending before public release | ⏳ Voiceover; re-time to it; final loudness measure; watch at phone size with sound | — |
+| Technical | ✅ H.264 1080×1920 30 fps, AAC 48 kHz, 41.5 s; stray chapter/data tracks stripped | — |
+| Loudness | ✅ −14.7 LUFS / −1.9 dBTP | The first mix peaked at +0.1 dBFS, so I added two-pass loudnorm and a limiter |
+| Pending before public release | ⏳ One human watch-through on a phone with sound. I can check frames and measure audio, but I can't hear the mix, so voice tone and music balance need your ears. | — |

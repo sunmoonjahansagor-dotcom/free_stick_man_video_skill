@@ -40,7 +40,15 @@ def main():
         chains.append("[vo][mduck][sfx]amix=inputs=3:normalize=0[pre]")
     else:
         chains.append("[music][sfx]amix=inputs=2:normalize=0[pre]")
-    chains.append(f"[pre]apad,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=9[aout]")
+    # pass 1: measure loudness of the pre-master mix
+    meas_chain = chains + [f"[pre]apad,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json[aout]"]
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *inputs, "-filter_complex", ";".join(meas_chain),
+                        "-map", "[aout]", "-f", "null", "-"], capture_output=True, text=True, check=True)
+    m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
+    # pass 2: linear normalisation with measured values + brickwall limiter at -1.5 dBTP
+    chains.append(f"[pre]apad,atrim=0:{DUR},loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
+                  f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,"
+                  f"aresample=48000,alimiter=limit=0.75:level=false[aout]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(chains),
            "-map", "0:v", "-map", "[aout]", "-dn", "-map_metadata", "-1", "-map_chapters", "-1", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", out]
     subprocess.run(cmd, check=True)

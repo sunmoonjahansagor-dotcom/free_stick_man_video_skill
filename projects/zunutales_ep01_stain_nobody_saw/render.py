@@ -394,8 +394,8 @@ def S4(t):  # 9.4-14.2 hide it: folder, hand, whole arm
                  shirt=[(200, 220, 255), (255, 220, 200), (220, 255, 220), (240, 230, 255)][i], tilt=lk * 0.5)
     spotlight(c, 540, -100, 540, 1500, 260, 0.9)
     c.vignette(0.4)
-    stage = 0 if t < 0.55 else 1 if t < 1.8 else 2 if t < 3.35 else 3
-    pop = ease_back(prog(t, [0, 0.55, 1.8, 3.35][stage], [0, 0.55, 1.8, 3.35][stage] + 0.2)) if stage else 1
+    stage = 0 if t < 1.2 else 1 if t < 2.35 else 2 if t < 3.7 else 3
+    pop = ease_back(prog(t, [0, 1.2, 2.35, 3.7][stage], [0, 1.2, 2.35, 3.7][stage] + 0.2)) if stage else 1
     def folder(cc, ch, u):
         if stage == 1:
             s = pop
@@ -425,14 +425,14 @@ def S4(t):  # 9.4-14.2 hide it: folder, hand, whole arm
     f = font("Poppins-ExtraBold.ttf", 60)
     for i in range(1, 4):
         if stage >= i:
-            s = ease_back(prog(t, [0.55, 1.8, 3.35][i - 1], [0.55, 1.8, 3.35][i - 1] + 0.2))
+            s = ease_back(prog(t, [1.2, 2.35, 3.7][i - 1], [1.2, 2.35, 3.7][i - 1] + 0.2))
             tag(c, 300 + (i - 1) * 240, 330, ["FOLDER", "HAND", "ARM?!"][i - 1], font("Poppins-ExtraBold.ttf", 44), s=s,
                 bg=ORANGE if i == stage else WHITE, col=WHITE if i == stage else INK)
     return c
 
 def S5(t):  # 14.2-19.6 meeting, idea trapped
     c = Canvas(PAPER); paper_bg(c)
-    c.cam(lerp(560, 600, ease(t / 5.4)), lerp(1050, 1020, ease(t / 5.4)), lerp(1.0, 1.18, ease(prog(t, 2.6, 5.4))))
+    c.cam(lerp(560, 600, ease(t / 5.4)), lerp(1050, 1020, ease(t / 5.4)), lerp(1.0, 1.18, ease(prog(t, 2.2, 4.9))))
     # whiteboard + boss
     c.rrect(80, 420, 640, 820, 16, fill=WHITE, outline=INK, w=8)
     c.line([(140, 760), (260, 680), (380, 720), (560, 520)], KETCHUP, 10)
@@ -446,14 +446,14 @@ def S5(t):  # 14.2-19.6 meeting, idea trapped
     hunch = math.sin(t * 2) * 0.1
     stickman(c, 560, 1520, 620, dict(la=(-60, 150), ra=(70, -150)), face="worried", look=(0, 1), stain=1.0, tilt=-0.4 + hunch)
     # thought bubble w/ idea in a jar
-    s = ease_back(prog(t, 2.6, 2.95))
+    s = ease_back(prog(t, 2.2, 2.5))
     if s > 0:
         for i, (bx, by, br) in enumerate([(610, 1000, 14), (640, 950, 22)]):
             c.circle(bx, by, br * s, fill=WHITE, outline=INK, w=5)
         jx, jy = 700, 760
         c.rrect(jx - 140 * s, jy - 170 * s, jx + 140 * s, jy + 150 * s, 40 * s, fill=(235, 245, 250), outline=INK, w=8)
         c.rrect(jx - 155 * s, jy - 205 * s, jx + 155 * s, jy - 160 * s, 12 * s, fill=(150, 150, 160), outline=INK, w=7)
-        lit = prog(t, 3.2, 3.4) * (1 - prog(t, 4.8, 4.9))
+        lit = prog(t, 2.75, 2.95) * (1 - prog(t, 4.8, 4.9))
         if s > 0.7:
             if lit > 0:
                 def glow(l): l.circle(jx, jy - 20, 120, fill=SPOT + (140,), outline=None)
@@ -461,8 +461,8 @@ def S5(t):  # 14.2-19.6 meeting, idea trapped
             c.circle(jx, jy - 20, 55, fill=mix((210, 210, 210), SPOT, lit), outline=INK, w=7)
             c.rrect(jx - 26, jy + 30, jx + 26, jy + 70, 6, fill=(150, 150, 160), outline=INK, w=6)
             # knocking: bulb bumps against the jar wall
-            if 3.4 < t < 4.8:
-                bump = abs(math.sin((t - 3.4) * 9)) * 18
+            if 2.95 < t < 4.8:
+                bump = abs(math.sin((t - 2.95) * 9)) * 18
                 c.line([(jx + 120 + bump, jy - 60), (jx + 150 + bump, jy - 80)], INK, 6)
                 c.line([(jx + 120 + bump, jy - 20), (jx + 160 + bump, jy - 20)], INK, 6)
     return c
@@ -502,7 +502,7 @@ def S7(t):  # 23.4-26 blink, "What shirt?"
     c.cam(lerp(580, 600, ease(t / 2.6)), 1050, lerp(1.3, 1.45, ease(t / 2.6)))
     def lamp(l): l.poly([(540, 560), (560, 560), (900, 1500), (180, 1500)], fill=SPOT + (60,), outline=None)
     c.overlay(lamp)
-    b1 = 0.15 < t < 0.3 or 0.45 < t < 0.58
+    b1 = 0.4 < t < 0.55 or 0.7 < t < 0.83
     stickman(c, 380, 1520, 640, dict(la=(-20, 100), ra=(60, -140)), face="shock" if t > 1.45 else "worried", look=(1, 0), stain=1.0)
     stickman(c, 740, 1520, 610, dict(la=(-10, 0), ra=(-40, -90)), face="neutral", look=(-1, 0), who="mira", blink=1.0 if b1 else 0)
     s = ease_back(prog(t, 1.25, 1.45))
@@ -520,7 +520,7 @@ def S8(t):  # 26-31.4 concept card
     c.text(540, 405, "EFFECT", font("Poppins-ExtraBold.ttf", 110 * max(s, 0.01)), col=ORANGE)
     c.text(540, 500, "(a real, studied bias)", font("Caveat.ttf", 54), col=GREY) if s > 0.8 else None
     # left: how watched you FEEL — giant spotlight + many eyes
-    k1 = prog(t, 1.6, 2.2)
+    k1 = prog(t, 2.7, 3.2)
     spotlight(c, 290, 700, 290, 1420, 210, 0.9 * k1)
     stickman(c, 290, 1420, 520, dict(la=(-60, 150), ra=(70, -150)), face="worried", look=(0, 1), stain=1.0)
     for i in range(8):
@@ -528,14 +528,14 @@ def S8(t):  # 26-31.4 concept card
         ex, ey = 290 + math.cos(a) * 230, 1080 + math.sin(a) * 300
         if k1 > i / 8: eye(c, ex, ey, 36, 1.0, 290, 1150)
     # right: how watched you ARE — one tiny glance
-    k2 = prog(t, 3.3, 3.8)
+    k2 = prog(t, 4.0, 4.4)
     stickman(c, 790, 1420, 520, dict(la=(-18, -8), ra=(18, 8)), face="neutral", look=(0, 0), stain=1.0)
     if k2 > 0:
         eye(c, 960, 860, 28 * ease_back(k2), 1.0 if (t % 1.6) > 0.15 else 0.0, 600, 900)
     c.line([(540, 690), (540, 1440)], (200, 195, 185), 6)
     f = font("Poppins-ExtraBold.ttf", 52)
-    if k1 > 0.3: tag(c, 290, 620, "HOW IT FEELS", f, s=ease_back(prog(t, 1.8, 2.1)), bg=INK, col=WHITE)
-    if k2 > 0.3: tag(c, 790, 620, "REALITY", f, s=ease_back(prog(t, 3.5, 3.8)), bg=ORANGE, col=WHITE)
+    if k1 > 0.3: tag(c, 290, 620, "HOW IT FEELS", f, s=ease_back(prog(t, 2.9, 3.2)), bg=INK, col=WHITE)
+    if k2 > 0.3: tag(c, 790, 620, "REALITY", f, s=ease_back(prog(t, 4.2, 4.5)), bg=ORANGE, col=WHITE)
     return c
 
 CROWD = [(110, 0.9, KETCHUP, "hat"), (300, 1.0, (120, 200, 120), "hand"), (480, 0.95, COFFEE, "book"),
@@ -548,12 +548,12 @@ def S9(t):  # 31.4-36.4 look closer: everyone hides something
     # phase A (0-2.5): close on Mira, scarf slips -> ketchup stain
     zA = 1.7; zB = 0.95
     c.cam(lerp(740, 850, ease(prog(t, 2.3, 2.9))), 1080, lerp(1.35, zA, ease(prog(t, 0, 0.8))) - 0.25 * ease(prog(t, 2.3, 2.9)))
-    slip = ease_out(prog(t, 0.9, 1.3))
+    slip = ease_out(prog(t, 1.45, 1.85))
     def scarf_cover(cc, ch, u):  # teal scarf held over stain, then slips
         oy = slip * 0.12 * u
         cc.rrect(ch[0] - 0.09 * u, ch[1] - 0.07 * u + oy, ch[0] + 0.09 * u, ch[1] + 0.06 * u + oy, 0.03 * u, fill=TEAL, outline=None)
-    if t > 3.9:
-        c.cam(560, 1000, lerp(1.25, 0.95, ease_out(prog(t, 3.9, 4.4))))
+    if t > 3.45:
+        c.cam(560, 1000, lerp(1.25, 0.95, ease_out(prog(t, 3.45, 3.95))))
         return S9_crowd(c, t)
     stickman(c, 380, 1520, 640, dict(la=(-20, 100), ra=(60, -140)), face="worried" if t < 3.2 else "wide", look=(1, 0), stain=1.0)
     stickman(c, 740, 1520, 610, dict(la=(-10, 0), ra=(-40, -100 + 40 * slip)), face="worried" if slip > 0.5 else "neutral",
@@ -570,7 +570,7 @@ def S9(t):  # 31.4-36.4 look closer: everyone hides something
 def S9_crowd(c, t):
     # phase C: whole crowd, each under a personal spotlight
     if True:
-        a = prog(t, 3.95, 4.1)
+        a = prog(t, 3.5, 3.65)
         for i, (cx_, hs, col, kind) in enumerate(CROWD):
             spotlight(c, cx_, 300, cx_, 1450, 95, 0.75 * a)
         for i, (cx_, hs, col, kind) in enumerate(CROWD):
@@ -598,7 +598,7 @@ def S10(t):  # 36.4-42 lights fade, Zunu lowers arm, smiles. end card + loop see
     pose = dict(la=(lerp(-60, -18, rel), lerp(150, -8, rel)), ra=(lerp(70, 18, rel), lerp(-150, 8, rel)))
     stickman(c, 560, 1880, 820, pose, face="smile" if rel > 0.7 else "worried", look=(0, 0), stain=1.0)
     # end card text (after narration, 4.6s+)
-    e = ease_back(prog(t, 4.65, 5.0))
+    e = ease_back(prog(t, 4.3, 4.65))
     if e > 0:
         def band(l): l.rrect(60, 300, 1020, 640, 40, fill=PAPER + (240,), outline=None)
         c.overlay(band, min(1, e))
@@ -619,10 +619,11 @@ def captions(img, t):
             n = len(ln["chunks"])
             # weight chunk duration by word count
             words = [len(ch.replace("|", " ").split()) for ch in ln["chunks"]]
-            tot = sum(words); acc = ln["start"]; span = ln["end"] - ln["start"]
+            tot = sum(words); acc = ln["start"]; span = ln.get("vo_end", ln["end"]) - ln["start"]
             for ch, wc in zip(ln["chunks"], words):
                 d = span * wc / tot
-                if acc <= t < acc + d:
+                last = ch is ln["chunks"][-1]
+                if acc <= t < (ln["end"] if last else acc + d):
                     draw_caption(img, ch, t - acc)
                     return
                 acc += d

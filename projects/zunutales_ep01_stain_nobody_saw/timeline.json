@@ -4,26 +4,27 @@
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "duration": 42.0
+  "duration": 41.5
  },
- "timing_note": "Narration windows are PLANNED at ~2.6 words/sec. After the real voiceover is recorded, replace start/end with measured times and re-render; every scene, caption and SFX cue is keyed to these windows.",
+ "timing_note": "Timed to the recorded Kokoro narration (build/vo_kokoro.wav). Line start = actual VO start; end = next line start (caption hold).",
  "lines": [
   {
    "id": "L1",
-   "start": 0.0,
-   "end": 3.0,
+   "start": 0.05,
+   "end": 3.5,
    "scene": "S1",
    "text": "One drop of coffee... and Zunu's whole day fell apart.",
    "chunks": [
     "ONE DROP|of coffee...",
     "and Zunu's whole day",
     "FELL APART."
-   ]
+   ],
+   "vo_end": 3.35
   },
   {
    "id": "L2",
-   "start": 3.0,
-   "end": 6.4,
+   "start": 3.5,
+   "end": 7.09,
    "scene": "S2",
    "text": "White shirt. Big meeting. A brown stain, dead center.",
    "chunks": [
@@ -31,24 +32,26 @@
     "BIG meeting.",
     "A brown stain,",
     "DEAD CENTER."
-   ]
+   ],
+   "vo_end": 6.9
   },
   {
    "id": "L3",
-   "start": 6.4,
-   "end": 9.4,
+   "start": 7.09,
+   "end": 9.65,
    "scene": "S3",
    "text": "On the train, he was sure everyone was staring.",
    "chunks": [
     "On the train,",
     "he was SURE",
     "everyone was STARING."
-   ]
+   ],
+   "vo_end": 9.4
   },
   {
    "id": "L4",
-   "start": 9.4,
-   "end": 14.2,
+   "start": 9.65,
+   "end": 13.92,
    "scene": "S4",
    "text": "So he hid it. Behind his folder. Then his hand. Then... his whole arm.",
    "chunks": [
@@ -56,12 +59,13 @@
     "Behind his FOLDER.",
     "Then his HAND.",
     "Then... his WHOLE ARM."
-   ]
+   ],
+   "vo_end": 13.62
   },
   {
    "id": "L5",
-   "start": 14.2,
-   "end": 19.6,
+   "start": 13.92,
+   "end": 18.88,
    "scene": "S5",
    "text": "In the meeting, he didn't say a word. His best idea stayed trapped in his head.",
    "chunks": [
@@ -70,35 +74,49 @@
     "His BEST IDEA",
     "stayed TRAPPED",
     "in his head."
-   ]
+   ],
+   "vo_end": 18.53
   },
   {
    "id": "L6",
-   "start": 19.6,
-   "end": 23.4,
+   "start": 18.88,
+   "end": 22.61,
    "scene": "S6",
    "text": "That night, he finally asked a coworker, \"Did you see my shirt?\"",
    "chunks": [
     "That night,",
     "he finally asked a coworker:",
     "\"Did you see MY SHIRT?\""
-   ]
+   ],
+   "vo_end": 22.31
   },
   {
-   "id": "L7",
-   "start": 23.4,
-   "end": 26.0,
+   "id": "L7a",
    "scene": "S7",
-   "text": "She blinked. \"What shirt?\"",
+   "text": "She blinked.",
    "chunks": [
-    "She blinked.",
+    "She blinked."
+   ],
+   "start": 22.61,
+   "vo_end": 23.4,
+   "end": 23.6
+  },
+  {
+   "id": "L7b",
+   "scene": "S7",
+   "text": "\"What shirt?\"",
+   "chunks": [
     "\"WHAT shirt?\""
-   ]
+   ],
+   "voice": "af_heart (Mira)",
+   "start": 23.6,
+   "vo_end": 24.34,
+   "end": 24.84
   },
   {
    "id": "L8",
-   "start": 26.0,
-   "end": 31.4,
+   "start": 24.84,
+   "end": 30.48,
    "scene": "S8",
    "text": "Psychologists call it the spotlight effect. We feel watched far more than we really are.",
    "chunks": [
@@ -107,12 +125,13 @@
     "We FEEL watched",
     "far more than",
     "we REALLY are."
-   ]
+   ],
+   "vo_end": 30.19
   },
   {
    "id": "L9",
-   "start": 31.4,
-   "end": 36.4,
+   "start": 30.48,
+   "end": 35.1,
    "scene": "S9",
    "text": "But look closer. She's hiding a stain too. So is he. So is everyone.",
    "chunks": [
@@ -120,12 +139,13 @@
     "She's hiding a stain TOO.",
     "So is HE.",
     "So is EVERYONE."
-   ]
+   ],
+   "vo_end": 34.79
   },
   {
    "id": "L10",
-   "start": 36.4,
-   "end": 41.0,
+   "start": 35.1,
+   "end": 39.58,
    "scene": "S10",
    "text": "We're all too busy hiding our own stain... to ever notice yours.",
    "chunks": [
@@ -133,59 +153,60 @@
     "hiding our OWN stain...",
     "to ever notice",
     "YOURS."
-   ]
+   ],
+   "vo_end": 39.08
   }
  ],
  "scenes": [
   {
    "id": "S1",
    "start": 0.0,
-   "end": 3.0
+   "end": 3.4
   },
   {
    "id": "S2",
-   "start": 3.0,
-   "end": 6.4
+   "start": 3.4,
+   "end": 6.99
   },
   {
    "id": "S3",
-   "start": 6.4,
-   "end": 9.4
+   "start": 6.99,
+   "end": 9.55
   },
   {
    "id": "S4",
-   "start": 9.4,
-   "end": 14.2
+   "start": 9.55,
+   "end": 13.82
   },
   {
    "id": "S5",
-   "start": 14.2,
-   "end": 19.6
+   "start": 13.82,
+   "end": 18.78
   },
   {
    "id": "S6",
-   "start": 19.6,
-   "end": 23.4
+   "start": 18.78,
+   "end": 22.35
   },
   {
    "id": "S7",
-   "start": 23.4,
-   "end": 26.0
+   "start": 22.35,
+   "end": 24.74
   },
   {
    "id": "S8",
-   "start": 26.0,
-   "end": 31.4
+   "start": 24.74,
+   "end": 30.38
   },
   {
    "id": "S9",
-   "start": 31.4,
-   "end": 36.4
+   "start": 30.38,
+   "end": 35.0
   },
   {
    "id": "S10",
-   "start": 36.4,
-   "end": 42.0
+   "start": 35.0,
+   "end": 41.5
   }
  ],
  "sfx": [
@@ -208,128 +229,128 @@
    "why": "spotlight slams on"
   },
   {
-   "t": 3.0,
+   "t": 3.4,
    "file": "artisticdude-swishes/swish-3.wav",
    "vol": 0.6,
    "why": "cut to label shot"
   },
   {
-   "t": 3.35,
+   "t": 3.75,
    "file": "rubberduck-water-40/bubble_01.ogg",
    "vol": 0.6,
    "why": "WHITE SHIRT tag pops"
   },
   {
-   "t": 4.2,
+   "t": 4.6,
    "file": "rubberduck-water-40/bubble_02.ogg",
    "vol": 0.6,
    "why": "9:00 clock tag pops"
   },
   {
-   "t": 5.55,
+   "t": 5.95,
    "file": "kenney-rpg/bookFlip1.ogg",
    "vol": 0.7,
    "why": "red marker circles stain"
   },
   {
-   "t": 6.4,
+   "t": 6.99,
    "file": "artisticdude-swishes/swish-7.wav",
    "vol": 0.6,
    "why": "cut to train"
   },
   {
-   "t": 6.4,
+   "t": 6.99,
    "file": "rubberduck-general-100-2/sfx100v2_loop_machine_01.ogg",
    "vol": 0.22,
    "why": "train rumble bed",
    "dur": 7.8
   },
   {
-   "t": 8.1,
+   "t": 8.69,
    "file": "kenney-impact/impactGeneric_light_002.ogg",
    "vol": 0.8,
    "why": "all heads snap toward Zunu"
   },
   {
-   "t": 8.6,
+   "t": 9.19,
    "file": "kenney-impact/impactGeneric_light_002.ogg",
    "vol": 0.6,
    "why": "wall eyes open"
   },
   {
-   "t": 9.95,
+   "t": 10.75,
    "file": "kenney-rpg/cloth1.ogg",
    "vol": 0.8,
    "why": "folder slaps over chest"
   },
   {
-   "t": 11.2,
+   "t": 11.9,
    "file": "kenney-rpg/cloth3.ogg",
    "vol": 0.8,
    "why": "hand covers"
   },
   {
-   "t": 12.75,
+   "t": 13.25,
    "file": "bart-squeak-toys/squeak toy/squeak toy - squeak2.wav",
    "vol": 0.5,
    "why": "arm contortion squeak"
   },
   {
-   "t": 14.2,
+   "t": 13.82,
    "file": "artisticdude-swishes/swish-3.wav",
    "vol": 0.6,
    "why": "cut to meeting"
   },
   {
-   "t": 17.4,
+   "t": 16.57,
    "file": "rubberduck-water-40/bubble_02.ogg",
    "vol": 0.5,
    "why": "idea bulb lights inside jar"
   },
   {
-   "t": 19.0,
+   "t": 18.62,
    "file": "rubberduck-general-100-2/sfx100v2_switch_01.ogg",
    "vol": 0.6,
    "why": "bulb goes dark"
   },
   {
-   "t": 19.6,
+   "t": 18.78,
    "file": "artisticdude-swishes/swish-7.wav",
    "vol": 0.5,
    "why": "cut to night street"
   },
   {
-   "t": 24.75,
+   "t": 23.7,
    "file": "record-scratch/160909__raccoonanimator__scratch-speed.wav",
    "vol": 0.7,
    "why": "'What shirt?' record scratch"
   },
   {
-   "t": 26.0,
+   "t": 24.74,
    "file": "kenney-jingles/jingles_PIZZI03.ogg",
    "vol": 0.6,
    "why": "concept card reveal"
   },
   {
-   "t": 31.4,
+   "t": 30.38,
    "file": "artisticdude-swishes/swish-3.wav",
    "vol": 0.6,
    "why": "pull back / look closer"
   },
   {
-   "t": 32.4,
+   "t": 31.83,
    "file": "kenney-rpg/cloth3.ogg",
    "vol": 0.7,
    "why": "Mira's scarf slips, ketchup stain"
   },
   {
-   "t": 33.9,
+   "t": 32.88,
    "file": "rubberduck-water-40/bubble_01.ogg",
    "vol": 0.5,
    "why": "passerby reveal"
   },
   {
-   "t": 35.35,
+   "t": 33.88,
    "file": "kenney-impact/impactGeneric_light_002.ogg",
    "vol": 0.7,
    "why": "crowd spotlights all click on"
@@ -339,7 +360,7 @@
   {
    "file": "music/bgm-investigations.mp3",
    "from": 0.0,
-   "to": 26.4,
+   "to": 25.14,
    "src_offset": 0.0,
    "vol": 0.2,
    "fade_out": 1.2,
@@ -347,8 +368,8 @@
   },
   {
    "file": "music/bgm-morning.mp3",
-   "from": 25.8,
-   "to": 42.0,
+   "from": 24.54,
+   "to": 41.5,
    "src_offset": 0.0,
    "vol": 0.22,
    "fade_in": 1.5,
