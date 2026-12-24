@@ -2,21 +2,18 @@
 """Lay out the Ep.7 narration clips, write build/vo_kokoro.wav and timeline.json."""
 import json, os, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); T = os.path.join(HERE, "build", "tts")
-GAPS = {"L1": 0.15, "L2": 1.1, "L3": 0.5, "L4": 0.4, "L5": 0.5, "L6": 0.45, "L7": 0.6, "L8": 0.45, "L9": 0.4, "L10": 0.5, "L11": 0.45}
-TAIL = 3.0
+GAPS = {"L1": 0.15, "L2": 0.7, "L3": 0.35, "L4": 0.35, "L5": 0.4, "L6": 0.3, "L7": 0.35, "L8": 0.35}
+TAIL = 2.5
 TEXT = {l["id"]: l["text"] for l in json.load(open(os.path.join(HERE, "script.json")))}
 CHUNKS = {
- "L1": ["Zunu is watching a video.", "Right at the BEST part,", "it stops MID-"],
- "L2": ["Three days later,", "he STILL can't stop", "thinking about it."],
- "L3": ["As the story goes,", "in 1920s BERLIN,", "the psychologist Kurt Lewin", "noticed a WAITER", "who remembered", "every UNPAID order."],
- "L4": ["But once the bill was PAID,", "the order VANISHED", "from his head."],
- "L5": ["His student,", "BLUMA ZEIGARNIK, tested it.", "People recalled", "INTERRUPTED tasks", "about TWICE as often", "as finished ones."],
- "L6": ["It became known as the", "ZEIGARNIK EFFECT.", "And it's a big reason", "CLIFFHANGERS work."],
- "L7": ["But here's the TWIST.", "A 2025 review", "of decades of studies", "found NO reliable", "memory boost", "for unfinished tasks."],
- "L8": ["What DID hold up?", "The URGE", "to go back and FINISH.", "Interrupted people tend", "to RETURN to the task."],
- "L9": ["So an open loop", "doesn't make you REMEMBER.", "It makes you ITCH."],
- "L10": ["The fix?", "When you have to stop,", "write down your", "very NEXT STEP.", "One study found", "making a specific PLAN", "quieted those nagging thoughts."],
- "L11": ["Zunu writes his plan.", "Finish the video tonight.", "Finally, PEACE."]}
+ "L1": ["Zunu's video STOPS,", "right at the BEST part."],
+ "L2": ["Three days later,", "he's STILL thinking about it."],
+ "L3": ["As the story goes,", "a Berlin WAITER", "remembered every UNPAID order,", "then FORGOT it once paid."],
+ "L4": ["BLUMA ZEIGARNIK", "tested it in 1927.", "INTERRUPTED tasks", "were recalled", "about TWICE as often."],
+ "L5": ["The TWIST?", "A 2025 review", "of the research", "found NO reliable", "memory boost."],
+ "L6": ["What held up", "is the URGE", "to go back and FINISH."],
+ "L7": ["So when you have to stop,", "write down your NEXT STEP.", "One study found", "a PLAN quiets the ITCH."],
+ "L8": ["Zunu writes his.", "Finally, PEACE.", "What's ONE thing", "you never finished?"]}
 sr = 24000; clips = {}; t = 0.0; place = []
 for lid in TEXT:
     a, r = sf.read(os.path.join(T, f"{lid}_t.wav"), dtype="float32"); assert r == sr
@@ -30,30 +27,28 @@ sf.write(os.path.join(HERE, "build", "vo_kokoro.wav"), vo, sr)
 lines = []
 for k, (lid, st, a) in enumerate(place):
     ve = st + len(a) / sr; nxt = place[k + 1][1] if k + 1 < len(place) else DUR
-    lines.append(dict(id=lid, text=TEXT[lid], chunks=CHUNKS[lid], start=st, vo_end=round(ve, 2), end=round(min(nxt, ve + 0.5) if lid != "L11" else ve + 0.4, 2)))
+    lines.append(dict(id=lid, text=TEXT[lid], chunks=CHUNKS[lid], start=st, vo_end=round(ve, 2), end=round(min(nxt, ve + 0.5) if lid != "L8" else ve + 0.4, 2)))
 S = {l["id"]: l["start"] for l in lines}
 scenes = [dict(id=f"S{i+1}", start=round(0 if i == 0 else l["start"] - 0.1, 2)) for i, l in enumerate(lines)]
 for i, s in enumerate(scenes): s["end"] = scenes[i + 1]["start"] if i + 1 < len(scenes) else DUR
 def at(lid, dt, f, vol, why, **kw): return dict(t=round(S[lid] + dt, 2), file=f, vol=vol, why=why, **kw)
 sfx = [
  at("L1", 0.0, "kenney-interface/select_002.ogg", 0.3, "play"),
- at("L1", 3.62, "kenney-interface/error_004.ogg", 0.45, "video cuts out"),
+ at("L1", 1.0, "kenney-interface/error_004.ogg", 0.45, "video cuts out"),
  at("L2", 0.1, "artisticdude-swishes/swish-7.wav", 0.3, "three days"),
  at("L3", 0.3, "artisticdude-swishes/swish-3.wav", 0.35, "Berlin"),
- at("L4", 0.8, "rubberduck-water-40/bubble_02.ogg", 0.45, "orders vanish"),
- at("L5", 4.6, "kenney-interface/switch_001.ogg", 0.3, "2x bar"),
- at("L6", 1.0, "artisticdude-swishes/swish-3.wav", 0.4, "title"),
- at("L7", 0.2, "kenney-impact/impactBell_heavy_000.ogg", 0.3, "twist"),
- at("L7", 5.0, "kenney-impact/impactGeneric_light_002.ogg", 0.5, "stamp"),
- at("L8", 2.0, "kenney-interface/select_002.ogg", 0.3, "resume"),
- at("L9", 2.2, "kenney-interface/question_001.ogg", 0.35, "itch"),
- at("L10", 2.6, "kenney-interface/tick_001.ogg", 0.4, "write"),
- at("L11", 2.6, "kenney-jingles/jingles_PIZZI07.ogg", 0.45, "end card"),
+ at("L3", 4.4, "rubberduck-water-40/bubble_02.ogg", 0.45, "orders vanish"),
+ at("L4", 5.6, "kenney-interface/switch_001.ogg", 0.3, "2x bar"),
+ at("L5", 0.1, "kenney-impact/impactBell_heavy_000.ogg", 0.3, "twist"),
+ at("L5", 3.4, "kenney-impact/impactGeneric_light_002.ogg", 0.5, "stamp"),
+ at("L6", 1.6, "kenney-interface/select_002.ogg", 0.3, "resume"),
+ at("L7", 1.3, "kenney-interface/tick_001.ogg", 0.4, "write"),
+ at("L8", 1.3, "kenney-jingles/jingles_PIZZI07.ogg", 0.45, "end card"),
 ]
-cut = S["L2"] - 1.0
+cut = S["L2"] - 0.6
 music = [dict(file="music/bgm-carefree.mp3", **{"from": 0.0}, to=round(cut, 2), src_offset=0.0, vol=0.15, fade_in=0.3, fade_out=0.05),
-         dict(file="music/bgm-investigations.mp3", **{"from": round(S["L2"] + 0.3, 2)}, to=round(S["L10"] + 0.2, 2), src_offset=0.0, vol=0.15, fade_in=1.0, fade_out=1.2),
-         dict(file="music/bgm-carefree.mp3", **{"from": round(S["L10"] - 0.4, 2)}, to=DUR, src_offset=8.0, vol=0.16, fade_in=1.5, fade_out=2.0)]
+         dict(file="music/bgm-investigations.mp3", **{"from": round(S["L2"] + 0.2, 2)}, to=round(S["L7"] + 0.2, 2), src_offset=0.0, vol=0.15, fade_in=1.0, fade_out=1.2),
+         dict(file="music/bgm-carefree.mp3", **{"from": round(S["L7"] - 0.4, 2)}, to=DUR, src_offset=8.0, vol=0.16, fade_in=1.5, fade_out=2.0)]
 TL = dict(title="ZunuTales Ep.7 - This Video Will Stop Mid-", format=dict(width=1080, height=1920, fps=30, duration=DUR),
           timing_note="Generated by build_timeline.py from the recorded Kokoro clips.", lines=lines, scenes=scenes, sfx=sfx, music=music)
 json.dump(TL, open(os.path.join(HERE, "timeline.json"), "w"), indent=1)

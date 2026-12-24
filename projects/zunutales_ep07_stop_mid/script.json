@@ -1,13 +1,34 @@
 [
- {"id": "L1", "text": "Zunu is watching a video. Right at the best part, it stops mid-"},
- {"id": "L2", "text": "Three days later, he still can't stop thinking about it."},
- {"id": "L3", "text": "As the story goes, in 1920s Berlin, the psychologist Kurt Lewin noticed a waiter who remembered every unpaid order."},
- {"id": "L4", "text": "But once the bill was paid, the order vanished from his head."},
- {"id": "L5", "text": "His student, Bluma Zeigarnik, tested it. People recalled interrupted tasks about twice as often as finished ones."},
- {"id": "L6", "text": "It became known as the Zeigarnik effect. And it's a big reason cliffhangers work."},
- {"id": "L7", "text": "But here's the twist. A 2025 review of decades of studies found no reliable memory boost for unfinished tasks."},
- {"id": "L8", "text": "What did hold up? The urge to go back and finish. Interrupted people tend to return to the task."},
- {"id": "L9", "text": "So an open loop doesn't make you remember. It makes you itch."},
- {"id": "L10", "text": "The fix? When you have to stop, write down your very next step. One study found that making a specific plan quieted those nagging thoughts."},
- {"id": "L11", "text": "Zunu writes his plan. Finish the video tonight. Finally, peace."}
+ {
+  "id": "L1",
+  "text": "Zunu's video stops, right at the best part."
+ },
+ {
+  "id": "L2",
+  "text": "Three days later, he's still thinking about it."
+ },
+ {
+  "id": "L3",
+  "text": "As the story goes, a Berlin waiter remembered every unpaid order, then forgot it once paid."
+ },
+ {
+  "id": "L4",
+  "text": "Bluma Zeigarnik tested it in nineteen twenty-seven. Interrupted tasks were recalled about twice as often."
+ },
+ {
+  "id": "L5",
+  "text": "The twist? A twenty twenty-five review of the research found no reliable memory boost."
+ },
+ {
+  "id": "L6",
+  "text": "What held up is the urge to go back and finish."
+ },
+ {
+  "id": "L7",
+  "text": "So when you have to stop, write down your next step. One study found a plan quiets the itch."
+ },
+ {
+  "id": "L8",
+  "text": "Zunu writes his. Finally, peace. What's one thing you never finished?"
+ }
 ]

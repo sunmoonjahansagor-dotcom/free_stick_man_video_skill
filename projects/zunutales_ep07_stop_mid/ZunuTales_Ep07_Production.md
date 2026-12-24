@@ -1,9 +1,10 @@
 # ZunuTales Ep.7: "This Video Will Stop Mid-" (the Zeigarnik effect, honestly)
 
-**Format:** YouTube Short, 1080x1920, 69.5 s. Mixed to −14.5 LUFS with a −2.0 dBTP true peak (narration pre-limited to remove a plosive spike).
+**Format:** YouTube Short, 1080x1920, 40.7 s (cut down from a 69.5 s first version, kept in `v1/`, after the channel review showed shorter Shorts keep more of their viewers). Mixed to −14.4 LUFS with a −2.0 dBTP true peak (narration pre-limited to remove a plosive spike).
 **Publish:** Fri 25 Dec 2026, 12:00 PM UK (12:00 UTC).
 
 ## Story
+(Short cut: 8 lines. It drops the title card and the "itch" beat and ends on a question for comments.)
 Zunu's video freezes at the best part, and three days later he still wonders what was in the chest. The video then tells the famous waiter story and Zeigarnik's experiment. The twist: a 2025 meta-analysis found no reliable memory advantage for unfinished tasks. What did hold up is the urge to resume. The fix is to write down your next step.
 
 ## Facts used (and how they're hedged)

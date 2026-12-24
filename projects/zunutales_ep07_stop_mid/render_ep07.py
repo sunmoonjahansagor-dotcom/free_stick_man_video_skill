@@ -77,6 +77,7 @@ def couch(c, x, y):
 
 
 
+
 GOLD = (245, 195, 60); GREY2 = (150, 150, 160); RED2 = (220, 60, 60); WARM = (250, 238, 220)
 CAFE = (92, 62, 50)
 
@@ -117,34 +118,12 @@ def show_scene(t, frozen):
         c.text(x + 120, y - 90, "?!", F(XB, 60), col=ORANGE)
     return fn
 
-def S1(t):
-    frozen = t > 3.75
-    c = room(t, dark=True)
-    tv(c, 540, 560, 760, 460, show_scene(t, frozen), t, frozen)
-    couch(c, 540, 1360)
-    info = stickman(c, 540, 1300, 460, dict(la=(-30, 20), ra=(30, -20)), face="shock" if frozen else "smile", look=(0, -1), blink=0)
-    if frozen:
-        tag(c, 540, 220, "BUFFERING...", F(XB, 56), s=ease_back(prog(t, 3.8, 4.1)), bg=WHITE, col=INK)
-    return c
 
 def calendar(c, x, y, day):
     c.rrect(x - 130, y - 150, x + 130, y + 150, 20, fill=WHITE, outline=INK, w=6)
     c.rrect(x - 130, y - 150, x + 130, y - 70, 20, fill=RED2, outline=INK, w=6)
     c.text(x, y - 110, "DAY", F(XB, 40), col=WHITE)
     c.text(x, y + 30, str(day), F(XB, 140), col=INK)
-
-def S2(t):
-    c = room(t, dark=True)
-    day = 1 + min(2, int(t / 0.7))
-    calendar(c, 820, 330, day)
-    c.rrect(80, 1180, 1000, 1330, 30, fill=(200, 200, 220), outline=INK, w=8)
-    c.rrect(80, 1100, 300, 1190, 30, fill=WHITE, outline=INK, w=6)
-    stickman(c, 220, 1070, 200, face="worried", look=(1, -1), blink=0)
-    c.circle(380, 900, 26, fill=WHITE, outline=INK, w=4); c.circle(440, 820, 38, fill=WHITE, outline=INK, w=4)
-    c.ellipse(560, 620, 260, 170, fill=WHITE, outline=INK, w=6)
-    chest(c, 560, 680, 90)
-    c.text(560, 520, "WHAT WAS IN IT?", F(XB, 40), col=INK)
-    return c
 
 def ticket(c, x, y, txt, s=1.0, a=1.0, paid=False):
     if s <= 0.01: return
@@ -166,32 +145,6 @@ def cafe(t):
 
 ORDERS = [(200, 560, "COFFEE"), (540, 470, "STRUDEL"), (880, 560, "SOUP"), (370, 760, "TEA"), (710, 760, "CAKE")]
 
-def S3(t):
-    c = cafe(t)
-    who_s = ease_back(prog(t, ct("L3", 3), ct("L3", 3) + 0.35))
-    stickman(c, 540, 1300, 400, dict(ra=(60, -60)), face="smile", look=(0, -0.5), who="other", scarf=False, shirt=WHITE)
-    c.text(540, 1360, "the waiter", F(CV, 52), col=WHITE) if who_s > 0 else None
-    if t > ct("L3", 2) and t < ct("L3", 3) + 0.5:
-        c.text(540, 370, "(Kurt Lewin noticing)", F(BD, 34), col=(220, 200, 180))
-    for i, (x, y, lab) in enumerate(ORDERS):
-        k = ease_back(prog(t, ct("L3", 5) + i * 0.15, ct("L3", 5) + 0.3 + i * 0.15))
-        ticket(c, x, y, lab, k)
-    return c
-
-def S4(t):
-    c = cafe(t)
-    stickman(c, 540, 1300, 400, dict(ra=(60, -60)), face="neutral" if t > ct("L4", 1) else "smile", look=(0, -0.5), who="other", scarf=False, shirt=WHITE)
-    for i, (x, y, lab) in enumerate(ORDERS):
-        st = ct("L4", 1) + i * 0.12
-        paid = t > ct("L4", 0) + 0.4
-        a = 1 - ease(prog(t, st, st + 0.5))
-        if a <= 0.02:
-            if t < st + 0.9: c.text(x, y, "poof", F(CV, 60), col=WHITE)
-            continue
-        ticket(c, x, y - 40 * (1 - a), lab, 0.6 + 0.4 * a, a, paid=paid)
-    if t > ct("L4", 2): c.text(540, 920, "...what order?", F(CV, 70), col=WHITE)
-    return c
-
 def card(c, x, y, lab, done, s=1.0):
     if s <= 0.01: return
     c.rrect(x - 120 * s, y - 80 * s, x + 120 * s, y + 80 * s, 16, fill=WHITE, outline=INK, w=5)
@@ -200,64 +153,6 @@ def card(c, x, y, lab, done, s=1.0):
         if done: c.line([(x - 30, y + 30), (x - 5, y + 52), (x + 35, y + 10)], (60, 180, 110), 10)
         else:
             c.rrect(x - 26, y + 10, x - 8, y + 56, 4, fill=ORANGE, outline=None); c.rrect(x + 8, y + 10, x + 26, y + 56, 4, fill=ORANGE, outline=None)
-
-def S5(t):
-    c = room(t)
-    c.text(540, 220, "Zeigarnik (1927)", F(BD, 36), col=GREY)
-    labs = ["PUZZLE", "BEADS", "SUMS", "CLAY"]
-    for i, lab in enumerate(labs):
-        k = ease_back(prog(t, ct("L5", 1) + i * 0.15, ct("L5", 1) + 0.3 + i * 0.15))
-        card(c, 180 + i * 240, 400, lab, i % 2 == 0, k)
-    if t > ct("L5", 2):
-        for k2, (lab, hgt, col, st) in enumerate((("INTERRUPTED", 560, ORANGE, ct("L5", 3)), ("FINISHED", 280, GREY2, ct("L5", 5)))):
-            g = ease_out(prog(t, st, st + 0.8))
-            x = 330 + k2 * 420; base = 1200
-            c.rrect(x - 120, base - 600, x + 120, base, 18, fill=(235, 232, 225), outline=INK, w=5)
-            if g > 0: c.rrect(x - 120, base - max(30, hgt * g), x + 120, base, 18, fill=col, outline=INK, w=5)
-            c.text(x, base + 55, lab, F(XB, 38), col=INK)
-        c.text(540, 1330, "how often each was remembered", F(CV, 52), col=INK)
-        if t > ct("L5", 4) + 0.3:
-            tag(c, 330, 820, "~2x", F(XB, 64), s=ease_back(prog(t, ct("L5", 4) + 0.3, ct("L5", 4) + 0.6)), bg=ORANGE, col=WHITE)
-    return c
-
-def S6(t):
-    c = room(t)
-    s = ease_back(prog(t, ct("L6", 1), ct("L6", 1) + 0.35))
-    if s > 0:
-        c.text(540, 300, "THE ZEIGARNIK", F(XB, max(1, 100 * s)), col=INK)
-        c.text(540, 430, "EFFECT", F(XB, max(1, 140 * s)), col=ORANGE)
-    if t > ct("L6", 2):
-        def fn(c2, x, y, w, h):
-            c2.text(x, y, "TO BE", F(XB, 80), col=INK); c2.text(x, y + 100, "CONTINUED...", F(XB, 70), col=RED2)
-        tv(c, 540, 900, 700, 420, fn)
-    else:
-        c.circle(540, 900, 160, fill=None, outline=INK, w=16)
-        c.rrect(640, 800, 760, 960, 0, fill=WARM, outline=None)
-        c.text(540, 900, "open loop", F(CV, 56), col=GREY)
-    return c
-
-def S7(t):
-    c = room(t)
-    tag(c, 540, 240, "THE TWIST", F(XB, 64), s=ease_back(prog(t, 0.1, 0.4)), bg=RED2, col=WHITE)
-    k = ease_back(prog(t, ct("L7", 1), ct("L7", 1) + 0.35))
-    if k > 0:
-        for i in range(6):
-            yy = 980 - i * 34
-            c.rrect(300 + (i % 2) * 14, yy - 30, 780 + (i % 2) * 14, yy + 30, 8, fill=WHITE, outline=INK, w=5)
-        c.rrect(280, 520, 800, 800, 20, fill=WHITE, outline=INK, w=6)
-        c.text(540, 590, "REVIEW, 2025", F(XB, 48), col=INK)
-        c.text(540, 660, "decades of studies", F(BD, 36), col=GREY)
-        c.text(540, 730, "Ghibellini & Meier", F(BD, 34), col=GREY)
-    st = ct("L7", 3)
-    sk = ease_back(prog(t, st, st + 0.25))
-    if sk > 0:
-        def stamp(l): l.rrect(220, 1080, 860, 1260, 20, fill=WARM + (255,), outline=None)
-        c.overlay(stamp)
-        c.rrect(240 * sk + 540 * (1 - sk), 1090, 840 * sk + 540 * (1 - sk), 1250, 20, fill=None, outline=RED2, w=12)
-        if sk > 0.8:
-            c.text(540, 1140, "NO RELIABLE", F(XB, 56), col=RED2)
-            c.text(540, 1210, "MEMORY BOOST", F(XB, 56), col=RED2)
-    return c
 
 def puzzle(c, x, y, s, missing=True, fill_k=0.0):
     cols = [(110, 150, 200), ORANGE, (60, 180, 110), GOLD]
@@ -268,40 +163,6 @@ def puzzle(c, x, y, s, missing=True, fill_k=0.0):
             off = (1 - fill_k) * 260 if (i == 1 and j == 1) else 0
             c.rrect(xx + 6 + off, yy + 6 - off * 0.6, xx + s / 2 - 6 + off, yy + s / 2 - 6 - off * 0.6, 14, fill=cols[i * 2 + j], outline=INK, w=6)
 
-def S8(t):
-    c = room(t)
-    tag(c, 540, 240, "WHAT HELD UP", F(XB, 56), s=ease_back(prog(t, 0.1, 0.4)), bg=(60, 180, 110), col=WHITE)
-    fk = ease(prog(t, ct("L8", 3), ct("L8", 4) + 0.6))
-    puzzle(c, 700, 760, 380, True, fk if t > ct("L8", 3) else 0.0)
-    pull = ease(prog(t, ct("L8", 1), ct("L8", 2) + 0.5))
-    stickman(c, lerp(200, 330, pull), 1250, 420, dict(ra=(lerp(40, 100, pull), -10)), face="wide" if fk < 0.9 else "smile", look=(1, -0.4), tilt=8 * pull)
-    if t > ct("L8", 1):
-        for k in range(3):
-            xx = 330 + k * 60 + (t * 120) % 60
-            c.line([(xx, 500), (xx + 34, 530), (xx, 560)], ORANGE, 10)
-    if t > ct("L8", 4): c.text(700, 1060, "back to finish it", F(CV, 56), col=INK)
-    return c
-
-def S9(t):
-    c = room(t)
-    gap = 1 - ease(prog(t, 99, 100))
-    c.circle(540, 650, 230, fill=None, outline=INK, w=20)
-    c.rrect(700, 520, 820, 720, 0, fill=WARM, outline=None)
-    c.text(540, 650, "OPEN\nLOOP" if False else "OPEN LOOP", F(XB, 56), col=INK)
-    if t < ct("L9", 2):
-        k = ease_back(prog(t, ct("L9", 1), ct("L9", 1) + 0.3))
-        if k > 0:
-            c.text(540, 980, "remember", F(XB, 80), col=GREY2)
-            c.line([(330, 980), (750, 980)], RED2, 12)
-    else:
-        k = ease_back(prog(t, ct("L9", 2), ct("L9", 2) + 0.3))
-        tag(c, 540, 980, "ITCH", F(XB, 100), s=k, bg=ORANGE, col=WHITE)
-    stickman(c, 230, 1320, 300, dict(ra=(-150, -60)), face="wobbly", look=(1, -0.3), tilt=math.sin(t * 14) * 3)
-    for k in range(3):
-        a = t * 8 + k * 2
-        c.line([(150 + k * 60, 960 + math.sin(a) * 10), (170 + k * 60, 930 + math.sin(a) * 10)], ORANGE, 8)
-    return c
-
 def notepad(c, x, y, lines_k, txt_lines):
     c.rrect(x - 260, y - 330, x + 260, y + 330, 20, fill=(255, 250, 215), outline=INK, w=8)
     c.rrect(x - 90, y - 360, x + 90, y - 300, 12, fill=GREY2, outline=INK, w=6)
@@ -311,34 +172,131 @@ def notepad(c, x, y, lines_k, txt_lines):
         k = lines_k[i] if i < len(lines_k) else 0
         if k > 0: c.text(x, y - 250 + i * 90, txt[:max(1, int(len(txt) * k))], f, col=INK)
 
-def S10(t):
-    c = room(t)
-    k1 = ease(prog(t, ct("L10", 2), ct("L10", 3) + 0.6))
-    notepad(c, 600, 760, [k1, ease(prog(t, ct("L10", 3), ct("L10", 3) + 0.8))], [("NEXT STEP:", F(XB, 54)), ("finish the video", F(CV, 66))])
-    stickman(c, 230, 1320, 380, dict(ra=(lerp(30, 70, k1), -40 + 10 * math.sin(t * 12) * (0 < k1 < 1))), face="neutral", look=(1, -0.3))
-    if t > ct("L10", 4):
-        c.text(540, 220, "Masicampo & Baumeister (2011)", F(BD, 32), col=GREY)
-        tag(c, 540, 300, "A PLAN QUIETS THE ITCH", F(XB, 46), s=ease_back(prog(t, ct("L10", 5), ct("L10", 5) + 0.3)), bg=(60, 180, 110), col=WHITE)
+def S1(t):
+    frozen = t > 1.05
+    c = room(t, dark=True)
+    tv(c, 540, 560, 760, 460, show_scene(t, frozen), t, frozen)
+    couch(c, 540, 1360)
+    info = stickman(c, 540, 1300, 460, dict(la=(-30, 20), ra=(30, -20)), face="shock" if frozen else "smile", look=(0, -1), blink=0)
+    if frozen:
+        tag(c, 540, 220, "BUFFERING...", F(XB, 56), s=ease_back(prog(t, 1.1, 1.4)), bg=WHITE, col=INK)
     return c
 
-def S11(t):
+def S2(t):
+    c = room(t, dark=True)
+    day = 1 + min(2, int(t / 0.7))
+    calendar(c, 820, 330, day)
+    c.rrect(80, 1180, 1000, 1330, 30, fill=(200, 200, 220), outline=INK, w=8)
+    c.rrect(80, 1100, 300, 1190, 30, fill=WHITE, outline=INK, w=6)
+    stickman(c, 220, 1070, 200, face="worried", look=(1, -1), blink=0)
+    c.circle(380, 900, 26, fill=WHITE, outline=INK, w=4); c.circle(440, 820, 38, fill=WHITE, outline=INK, w=4)
+    c.ellipse(560, 620, 260, 170, fill=WHITE, outline=INK, w=6)
+    chest(c, 560, 680, 90)
+    c.text(560, 520, "WHAT WAS IN IT?", F(XB, 40), col=INK)
+    return c
+
+def S3(t):
+    c = cafe(t)
+    gone = t > ct("L3", 3)
+    stickman(c, 540, 1300, 400, dict(ra=(60, -60)), face="neutral" if gone else "smile", look=(0, -0.5), who="other", scarf=False, shirt=WHITE)
+    if t > ct("L3", 1): c.text(540, 1360, "the waiter", F(CV, 52), col=WHITE)
+    for i, (x, y, lab) in enumerate(ORDERS):
+        k = ease_back(prog(t, ct("L3", 2) + i * 0.12, ct("L3", 2) + 0.3 + i * 0.12))
+        st = ct("L3", 3) + 0.3 + i * 0.1
+        a = 1 - ease(prog(t, st, st + 0.4))
+        if a <= 0.02:
+            if t < st + 0.8: c.text(x, y, "poof", F(CV, 60), col=WHITE)
+            continue
+        ticket(c, x, y - 40 * (1 - a), lab, k * (0.6 + 0.4 * a), a, paid=gone)
+    if t > ct("L3", 3) + 1.0: c.text(540, 650, "...what order?", F(CV, 70), col=WHITE)
+    return c
+
+def S4(t):
+    c = room(t)
+    tag(c, 540, 200, "THE ZEIGARNIK EFFECT", F(XB, 50), s=ease_back(prog(t, 0.1, 0.4)), bg=ORANGE, col=WHITE)
+    c.text(540, 285, "Zeigarnik (1927)", F(BD, 32), col=GREY)
+    labs = ["PUZZLE", "BEADS", "SUMS", "CLAY"]
+    for i, lab in enumerate(labs):
+        k = ease_back(prog(t, ct("L4", 0) + 0.3 + i * 0.15, ct("L4", 0) + 0.6 + i * 0.15))
+        card(c, 180 + i * 240, 400, lab, i % 2 == 0, k)
+    if t > ct("L4", 1):
+        for k2, (lab, hgt, col, st) in enumerate((("INTERRUPTED", 560, ORANGE, ct("L4", 2)), ("FINISHED", 280, GREY2, ct("L4", 3)))):
+            g = ease_out(prog(t, st, st + 0.8))
+            x = 330 + k2 * 420; base = 1200
+            c.rrect(x - 120, base - 600, x + 120, base, 18, fill=(235, 232, 225), outline=INK, w=5)
+            if g > 0: c.rrect(x - 120, base - max(30, hgt * g), x + 120, base, 18, fill=col, outline=INK, w=5)
+            c.text(x, base + 55, lab, F(XB, 38), col=INK)
+        c.text(540, 1330, "how often each was remembered", F(CV, 52), col=INK)
+        if t > ct("L4", 4) + 0.3:
+            tag(c, 330, 820, "~2x", F(XB, 64), s=ease_back(prog(t, ct("L4", 4) + 0.3, ct("L4", 4) + 0.6)), bg=ORANGE, col=WHITE)
+    return c
+
+def S5(t):
+    c = room(t)
+    tag(c, 540, 240, "THE TWIST", F(XB, 64), s=ease_back(prog(t, 0.1, 0.4)), bg=RED2, col=WHITE)
+    k = ease_back(prog(t, ct("L5", 1), ct("L5", 1) + 0.35))
+    if k > 0:
+        for i in range(6):
+            yy = 980 - i * 34
+            c.rrect(300 + (i % 2) * 14, yy - 30, 780 + (i % 2) * 14, yy + 30, 8, fill=WHITE, outline=INK, w=5)
+        c.rrect(280, 520, 800, 800, 20, fill=WHITE, outline=INK, w=6)
+        c.text(540, 590, "REVIEW, 2025", F(XB, 48), col=INK)
+        c.text(540, 660, "decades of studies", F(BD, 36), col=GREY)
+        c.text(540, 730, "Ghibellini & Meier", F(BD, 34), col=GREY)
+    st = ct("L5", 3)
+    sk = ease_back(prog(t, st, st + 0.25))
+    if sk > 0:
+        def stamp(l): l.rrect(220, 1080, 860, 1260, 20, fill=WARM + (255,), outline=None)
+        c.overlay(stamp)
+        c.rrect(240 * sk + 540 * (1 - sk), 1090, 840 * sk + 540 * (1 - sk), 1250, 20, fill=None, outline=RED2, w=12)
+        if sk > 0.8:
+            c.text(540, 1140, "NO RELIABLE", F(XB, 56), col=RED2)
+            c.text(540, 1210, "MEMORY BOOST", F(XB, 56), col=RED2)
+    return c
+
+def S6(t):
+    c = room(t)
+    tag(c, 540, 240, "WHAT HELD UP", F(XB, 56), s=ease_back(prog(t, 0.1, 0.4)), bg=(60, 180, 110), col=WHITE)
+    fk = ease(prog(t, ct("L6", 2), ct("L6", 2) + 1.2))
+    puzzle(c, 700, 760, 380, True, fk if t > ct("L6", 2) else 0.0)
+    pull = ease(prog(t, ct("L6", 1), ct("L6", 2) + 0.3))
+    stickman(c, lerp(200, 330, pull), 1250, 420, dict(ra=(lerp(40, 100, pull), -10)), face="wide" if fk < 0.9 else "smile", look=(1, -0.4), tilt=8 * pull)
+    if t > ct("L6", 1):
+        for k in range(3):
+            xx = 330 + k * 60 + (t * 120) % 60
+            c.line([(xx, 500), (xx + 34, 530), (xx, 560)], ORANGE, 10)
+    if t > ct("L6", 2) + 0.8: c.text(700, 1060, "back to finish it", F(CV, 56), col=INK)
+    return c
+
+def S7(t):
+    c = room(t)
+    k1 = ease(prog(t, ct("L7", 1), ct("L7", 1) + 0.9))
+    notepad(c, 600, 760, [k1, ease(prog(t, ct("L7", 1) + 0.5, ct("L7", 1) + 1.3))], [("NEXT STEP:", F(XB, 54)), ("finish the video", F(CV, 66))])
+    stickman(c, 230, 1320, 380, dict(ra=(lerp(30, 70, k1), -40 + 10 * math.sin(t * 12) * (0 < k1 < 1))), face="neutral", look=(1, -0.3))
+    if t > ct("L7", 2):
+        c.text(540, 220, "Masicampo & Baumeister (2011)", F(BD, 32), col=GREY)
+        tag(c, 540, 300, "A PLAN QUIETS THE ITCH", F(XB, 46), s=ease_back(prog(t, ct("L7", 3), ct("L7", 3) + 0.3)), bg=(60, 180, 110), col=WHITE)
+    return c
+
+def S8(t):
     c = room(t)
     couch(c, 540, 1360)
-    stickman(c, 540, 1300, 460, dict(la=(-150, -40), ra=(150, 40)), face="closed" if t > ct("L11", 2) else "smile", look=(0, 0))
+    stickman(c, 540, 1300, 460, dict(la=(-150, -40), ra=(150, 40)), face="closed" if t > ct("L8", 1) else "smile", look=(0, 0))
     c.rrect(760, 1010, 960, 1160, 10, fill=(255, 250, 215), outline=INK, w=5)
     c.text(860, 1060, "finish video", F(CV, 34), col=INK); c.text(860, 1110, "tonight", F(CV, 34), col=INK)
-    e = ease_back(prog(t, ct("L11", 2) + 0.4, ct("L11", 2) + 0.75))
+    e = ease_back(prog(t, ct("L8", 1) + 0.4, ct("L8", 1) + 0.75))
     if e > 0:
         def band(l): l.rrect(60, 300, 1020, 620, 40, fill=PAPER + (240,), outline=None)
         c.overlay(band, min(1, e))
         c.text(540, 405, "ZunuTales", F(XB, max(1, 104 * e)), col=INK)
-        c.text(540, 530, "close your loops", F(CV, 64), col=ORANGE)
-    if t > ct("L11", 2):
+        c.text(540, 530, "what did YOU never finish?", F(CV, 58), col=ORANGE)
+    if t > ct("L8", 1):
         for k in range(3):
             c.text(700 + k * 50, 760 - k * 50 - (t * 30) % 30, "z", F(XB, 50 + k * 10), col=GREY2)
     return c
 
-SCENES = {f"S{i}": f for i, f in enumerate([S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11], 1)}
+
+SCENES = {f"S{i}": f for i, f in enumerate([S1, S2, S3, S4, S5, S6, S7, S8], 1)}
 captions = R.captions
 
 def frame(i):
